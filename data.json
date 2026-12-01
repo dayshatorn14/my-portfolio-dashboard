@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-11-30T20:09:45.702337+07:00",
+    "last_updated": "2026-12-02T03:38:27.839529+07:00",
     "summary": {
-        "total_value_thb": 31234.692189320067,
-        "total_profit_thb": 2221.8304338222915,
-        "total_profit_percent": 7.65808782513937
+        "total_value_thb": 31377.85110425285,
+        "total_profit_thb": 2363.232930726819,
+        "total_profit_percent": 8.144973394421976
     },
     "assets": [
         {
@@ -19,188 +19,72 @@
             "symbol": "SIRI",
             "shares": 2000,
             "cost_per_unit_thb": 1.41,
-            "current_price_thb": 1.399999976158142,
-            "total_value_thb": 2799.999952316284,
-            "profit_thb": -20.00004768371582,
-            "profit_percent": -0.7092215490679369
+            "current_price_thb": 1.3899999856948853,
+            "total_value_thb": 2779.9999713897705,
+            "profit_thb": -40.00002861022949,
+            "profit_percent": -1.4184407308592017
         },
         {
             "symbol": "OSP",
             "shares": 40,
             "cost_per_unit_thb": 15.23,
-            "current_price_thb": 19.149999618530273,
-            "total_value_thb": 765.9999847412109,
-            "profit_thb": 156.7999847412109,
-            "profit_percent": 25.73867116566167
+            "current_price_thb": 19.549999237060547,
+            "total_value_thb": 781.9999694824219,
+            "profit_thb": 172.79996948242183,
+            "profit_percent": 28.365063933424462
         },
         {
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.535955018333391,
-            "total_value_thb": 10249.08001379124,
-            "profit_thb": 249.08046283123986,
-            "profit_percent": 2.490804740159495
+            "current_price_thb": 11.721120415696722,
+            "total_value_thb": 10413.58958151634,
+            "profit_thb": 413.59003055634093,
+            "profit_percent": 4.135900491281886
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3678.60009765625,
-            "cost_per_unit_thb": 135867.27428340912,
-            "current_price_thb": 124630.97523776256,
-            "total_value_thb": 1819.6122384713333,
-            "profit_thb": -164.04996606643977,
-            "profit_percent": -8.270055541269244
+            "current_price_usd": 3640.300048828125,
+            "cost_per_unit_thb": 135987.5768880844,
+            "current_price_thb": 123442.57410029601,
+            "total_value_thb": 1802.261581864322,
+            "profit_thb": -183.15704070171046,
+            "profit_percent": -9.225109436366179
         }
     ],
     "ai_analysis": {
-        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยลบ:</b> ความกังวลต่อนโยบายภาษีนำเข้าของสหรัฐฯ ภายใต้โดนัลด์ ทรัมป์ และการคุมเข้มส่งออกชิป AI ส่งผลกระทบเชิงลบต่อ Sentiment ตลาดเอเชียและไทย</li><li><b>ปัจจัยลบ:</b> เงินบาทอ่อนค่าแตะระดับ 34 บาท/ดอลลาร์ ประกอบกับ Fund Flow ต่างชาติที่ไหลออกต่อเนื่อง และแรงกดดันเชิงโครงสร้างเศรษฐกิจไทยที่เติบโตช้า</li><li><b>ปัจจัยบวก:</b> การนำเกณฑ์ Uptick มาใช้ช่วยชะลอแรงขาย Short Sell พร้อมแรงหนุนระยะยาวจากเทคโนโลยี AI ที่กระตุ้นกลุ่มนวัตกรรมระดับโลก</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยบวก:</b> ความเสี่ยงด้านภูมิรัฐศาสตร์และการปรับขั้วเศรษฐกิจสู่กลุ่ม BRICS+ สนับสนุนความต้องการถือครองทองคำเพื่อกระจายความเสี่ยงของธนาคารกลาง</li><li><b>ปัจจัยลบ/ผันผวน:</b> ค่าเงินดอลลาร์ที่ผันผวนและการคาดการณ์ทิศทางอัตราดอกเบี้ยของเฟดที่ยังไม่แน่นอน สร้างแรงกดดันและแรงขายทำกำไรในระยะสั้น</li></ul>",
-        "recommendations": {
-            "SCB": {
-                "action": "HOLD",
-                "reason": "กำไรสะสม 14.71% และมีปัจจัยบวกจากพันธมิตร BlackRock หนุนกลุ่ม Wealth แนะนำถือรับเงินปันผลต่อเนื่อง"
-            },
-            "SIRI": {
-                "action": "HOLD",
-                "reason": "ผลตอบแทนติดลบเล็กน้อย 0.71% อสังหาฯ ยังรอแรงหนุนมาตรการรัฐ แนะนำถือรอการฟื้นตัวและรับเงินปันผลสูง"
-            },
-            "OSP": {
-                "action": "SELL",
-                "reason": "ผลตอบแทนสูงถึง 25.74% แนะนำขายทำกำไรเพื่อลดความเสี่ยงจากตลาดผันผวนและนำเงินสดไปกระจายความเสี่ยง"
-            },
-            "K-US500XUH": {
-                "action": "HOLD",
-                "reason": "กำไร 2.49% ดัชนีหุ้นสหรัฐฯ ยังแข็งแกร่งด้วยกระแส AI แม้มีความเสี่ยงระยะสั้นเรื่องข้อจำกัดการค้า"
-            },
-            "MTS-GOLD": {
-                "action": "BUY",
-                "reason": "ขาดทุน 8.27% ถือเป็นจังหวะย่อตัวสะสมถัวเฉลี่ยเพื่อเป็นสินทรัพย์ป้องกันความเสี่ยงจากความตึงเครียดของขั้วอำนาจโลก"
-            }
-        },
-        "daily_picks": [
-            {
-                "symbol": "ADVANC",
-                "name": "บมจ. แอดวานซ์ อินโฟร์ เซอร์วิส",
-                "reason": "หุ้นปลอดภัย (Defensive) มีกระแสเงินสดแข็งแกร่ง ไม่ได้รับผลกระทบจากสงครามภาษีการค้า และจ่ายปันผลสม่ำเสมอ",
-                "tag": "Defensive"
-            },
-            {
-                "symbol": "BDMS",
-                "name": "บมจ. กรุงเทพดุสิตเวชการ",
-                "reason": "ธุรกิจการแพทย์ทนทานต่อสภาวะเศรษฐกิจชะลอตัว ได้อานิสงส์ต่อเนื่องจากการท่องเที่ยวเชิงการแพทย์ (Medical Tourism)",
-                "tag": "Value"
-            }
-        ]
+        "market_analysis": "Error: 504 Deadline expired before operation could complete.",
+        "recommendations": {},
+        "daily_picks": []
     },
-    "global_watchlist": [
-        {
-            "symbol": "NVDA",
-            "name": "NVIDIA Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำชิปประมวลผล AI และ Data Center ที่ครองส่วนแบ่งตลาดโลก ได้รับประโยชน์สูงสุดจากกระแสการลงทุน AI ทั่วโลก",
-            "category": "Semiconductor / AI"
-        },
-        {
-            "symbol": "MSFT",
-            "name": "Microsoft Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำ Cloud Computing และซอฟต์แวร์องค์กรที่บูรณาการ AI เข้าสู่สายผลิตภัณฑ์หลักได้อย่างมีประสิทธิภาพและสร้างรายได้จริง",
-            "category": "Tech / Software"
-        },
-        {
-            "symbol": "TSM",
-            "name": "Taiwan Semiconductor Manufacturing Co.",
-            "exchange": "NYSE",
-            "reason": "โรงงานรับจ้างผลิตชิปขั้นสูงรายใหญ่ที่สุดของโลก เป็นข้อต่อสำคัญในห่วงโซ่อุปทานเทคโนโลยีและ AI ระดับสากล",
-            "category": "Semiconductor"
-        },
-        {
-            "symbol": "ASML",
-            "name": "ASML Holding N.V.",
-            "exchange": "EURONEXT",
-            "reason": "ผู้ผูกขาดเทคโนโลยีเครื่องผลิตชิปขั้นสูงแบบ EUV เพียงหนึ่งเดียวในโลก มีความสามารถในการแข่งขันไร้คู่แข่งโดยตรง",
-            "category": "Semiconductor Equipment"
-        },
-        {
-            "symbol": "NOVO-B",
-            "name": "Novo Nordisk A/S",
-            "exchange": "CPSE",
-            "reason": "ผู้นำระดับโลกด้านยารักษาโรคเบาหวานและยาลดน้ำหนักกลุ่ม GLP-1 ซึ่งมีอุปสงค์ทั่วโลกเติบโตในระดับสูงต่อเนื่อง",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "HDB",
-            "name": "HDFC Bank Limited",
-            "exchange": "NYSE",
-            "reason": "ธนาคารเอกชนชั้นนำของอินเดีย รับอานิสงส์โดยตรงจากการเติบโตทางเศรษฐกิจของอินเดียและกลุ่ม EM ในระยะยาว",
-            "category": "Financials"
-        },
-        {
-            "symbol": "0700",
-            "name": "Tencent Holdings Ltd.",
-            "exchange": "HKEX",
-            "reason": "ผู้นำเทคโนโลยีและเกมระดับโลกจากจีน มีงบการเงินแข็งแกร่งและระดับการประเมินมูลค่า (Valuation) ที่น่าดึงดูด",
-            "category": "Tech / Internet"
-        },
-        {
-            "symbol": "1211",
-            "name": "BYD Company Limited",
-            "exchange": "HKEX",
-            "reason": "ผู้นำการผลิตยานยนต์ไฟฟ้าและแบตเตอรี่ มีความได้เปรียบด้านการควบคุมต้นทุนและกำลังขยายส่วนแบ่งตลาดโลกอย่างรวดเร็ว",
-            "category": "Automotive / Clean Energy"
-        },
-        {
-            "symbol": "AMZN",
-            "name": "Amazon.com, Inc.",
-            "exchange": "NASDAQ",
-            "reason": "ได้แรงหนุนคู่ขนานจากธุรกิจคลาวด์ AWS ที่ได้อานิสงส์จาก AI และธุรกิจอีคอมเมิร์ซที่รักษาการขยายตัวของกำไรได้ดี",
-            "category": "Consumer Discretionary / Cloud"
-        },
-        {
-            "symbol": "BLK",
-            "name": "BlackRock, Inc.",
-            "exchange": "NYSE",
-            "reason": "ผู้จัดการสินทรัพย์รายใหญ่ที่สุดในโลก รับเม็ดเงินไหลเข้าจากการจัดพอร์ตระดับสากลและผลิตภัณฑ์ ETF ทั่วโลก",
-            "category": "Financials"
-        },
-        {
-            "symbol": "LLY",
-            "name": "Eli Lilly and Company",
-            "exchange": "NYSE",
-            "reason": "บริษัทยาชั้นนำสหรัฐฯ ที่มีนวัตกรรมยารักษาโรคอ้วนและเบาหวาน มีแนวโน้มการเติบโตของกำไรที่โดดเด่นและมีเสถียรภาพ",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "SAP",
-            "name": "SAP SE",
-            "exchange": "XETRA",
-            "reason": "ยักษ์ใหญ่ซอฟต์แวร์องค์กรแห่งยุโรปที่ประสบความสำเร็จในการเปลี่ยนผ่านสู่ Cloud ERP พร้อมการผนวกโซลูชัน AI",
-            "category": "Tech / Software"
-        },
-        {
-            "symbol": "BTC",
-            "name": "Bitcoin",
-            "exchange": "Crypto",
-            "reason": "สินทรัพย์ดิจิทัลหลักที่ได้รับการยอมรับจากสถาบันการเงินผ่าน Spot ETF ใช้ป้องกันความเสี่ยงจากการลดค่าเงินของระบบการเงินโลก",
-            "category": "Cryptocurrency"
-        },
-        {
-            "symbol": "ETH",
-            "name": "Ethereum",
-            "exchange": "Crypto",
-            "reason": "บล็อกเชนชั้นนำสำหรับการประมวลผล Smart Contract และการพัฒนาสินทรัพย์ในโลกจริงเข้าสู่บล็อกเชน (Tokenization)",
-            "category": "Cryptocurrency"
-        },
-        {
-            "symbol": "GOOGL",
-            "name": "Alphabet Inc.",
-            "exchange": "NASDAQ",
-            "reason": "มีฐานะการเงินแข็งแกร่ง ผูกขาดตลาด Search Engine และมีขีดความสามารถการวิจัยและพัฒนา AI ระดับแนวหน้าของโลก",
-            "category": "Tech / Internet"
-        }
-    ],
+    "global_watchlist": [],
     "news": [
+        {
+            "title": "หุ้นไทย ปิดลบ 3.16 จุด พักตัวรับแรงขายทำกำไรหลังพุ่งแรง ไร้ปัจจัยใหม่หนุน จับตาจ้างงานสหรัฐฯ - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CbXNsTkdlNzkyUWFrNW93RmIxUkJVTFRYc3NMNUlrUUtURXRPNjFESHhDeVA1OTNBNC1ZZlNaWVRmNGczVDMtZXhPWmRRSGZ4R1RydDN3?oc=5",
+            "source": "LINE TODAY",
+            "date": "2026-12-01T12:13:38+00:00"
+        },
+        {
+            "title": "ทางรอดเศรษฐกิจไทย เปลี่ยนบริโภคอนาคตสู่สร้างอนาคต | การเงินธนาคาร - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wNzEwd1NPMkJ1TExQN0lzOWJ6eW04a2VSTkF0eHV3T01jdEwzdW1pZlBBYlBDdlhvQlZtUU9vdm0tTTc3T0Q4YzFpWXg2eFp1RlN6YXNn?oc=5",
+            "source": "LINE TODAY",
+            "date": "2026-12-01T11:59:57+00:00"
+        },
+        {
+            "title": "จับตาเศรษฐกิจโลก 'เจนเซน หวง' ซีอีโอเอ็นวิเดีย เตรียมให้การกับสภาคองเกรสวันนี้ - แนวหน้า",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ed2lVZFdTR1pTdS1DSXJ6MWIwWmJvc1VZMk9fUGlUMkJDbnVybWxGQ2FmRTNCVmp2cDFSVjd2bFpVcG1Vc0RjVlZWZzNfbDFDN0xBSmhlaFZtZw?oc=5",
+            "source": "แนวหน้า",
+            "date": "2026-12-01T04:22:27+00:00"
+        },
+        {
+            "title": "Uptick รีเทิร์น! หุ้นไทยไปได้แค่ไหน - ข่าวหุ้นธุรกิจออนไลน์",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HYndPSHFQcE82NlJTWnBFNFRfeVNjdmxuM0FlTjN1RFd2djFQeXBrOHZjblRTaWxfdWNWUzFxMEdsbXpJY2JVQTNFRnc0dw?oc=5",
+            "source": "ข่าวหุ้นธุรกิจออนไลน์",
+            "date": "2026-11-30T23:30:39+00:00"
+        },
         {
             "title": "ศก.โลกจ่อ ‘พลิกขั้ว’ ใน 8 ปี! ชาติ EM จ่อแซงชาติพัฒนาแล้ว BRICS+ จ่อครอง GDP โลก 40% อินเดียคาดโตทะยาน 5.5 เท่า . รายงานคาดการณ์ระยะยาวของ “สถาบันวิจัย BRICS+ Thinking” ระบุว่า “กลุ่มประเทศเศรษฐกิจเกิดใหม่” จะมีสัดส่วน GDP เกินครึ่งหนึ่งของเศรษฐกิจโลกภายในปี 20 - Facebook",
             "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxNU2JocUhVay1kX3E3QWNzZk9CUzdFc3hVcTQzOHY1eVZzWUdpenlSeUI0TWdELV9PRDhYWTdvdTY1NGo1Yk1FV0N0bGU3dDdMc1MzdFQ2NnJBMWxPYjFqUWlGTHpLV0JLNWY3OWd1LVRRbkU4Z2pKTEV0NkkwejZvVUpuenZ6alpvUjVMOG5GM1EyLUNqSVRJSDl3b01xM0NmaGlSd3FQd1JNb3QwZ0k0aUtONEozbC16RzhDS1k1OTVxUmJWR1lqOW9tUktUd0pVaVozMVlOcF9CQ1VFTS1FV2JlMnVLU3dERE15TVYzcVltT2NoUDc2eW4yRHVVWXZ3QXh2REdZVlhyUGg3bTAtZjNYRVJ0ajNIeUMtS21tQkZwb3VmVjRPLXNlVXdqdV8wUmhKMEpZSGVSQk5jRjJKVkNoNVFqVlF1NjVoVzk2OVV4LTRwUTBzSTV4TTE1R0luN3NWV0NnRFRkWjZyOFZ1RllWN2ppRUlfZGh5a05xUEhuMG1YSUZYV3ZXVUZNMk1MOWpidDlCWk9KVnRRZFBTRThDVU1GWkVPUDZzRjZPbUhoVFA1NnBmZFh3ZXVzYTNjQk5RX2JFOVc0M1VuNDI4RHlJV1QxZUxXMGxBbkZUcTFfY0ZVcTk5NWxNdFBaUTQ5c2Nxb3kwQ19UYlRVdjJ4TGVyZUtQWVdVdHhjMW5YdmxlTzJXLUo0eWZkZDdFLU1VdlUya2JKcXFDSmZSbzZMMkxNQVZ4SEZkQjBBSnlMVG5pWVpNR2VwV2tSSmNtc1JDM3NVTTN5LVBwVDdJQlpGTHFCYjg3QUdNU1lfeVd4bEltbmQxajZfdUtQZkZ5bFptR2NoRXJlTExZaHBWTkpSeV84Z2ppU0tPS0ZPdzktcnI3dlZWeDdYdEFVRGNtekV6VmFOak1EbUtJaE1pcjNVUS1jQlIzMVA3QloyQlFWdGxwZ19UNjBEWW1ocGVDVnZWdS1HelVadnZxU3RoaV9MNGtrRTEwQWwtQVBtQWZIenZyQ2prNlkwVV91RG0zemhZSjI3eDBsZmpWWWQ2?oc=5",
@@ -220,6 +104,12 @@
             "date": "2026-11-30T10:39:03+00:00"
         },
         {
+            "title": "หุ้นไทยวันนี้ 30 พ.ย. ปิดพุ่ง 30.38 จุด วอลุ่มแน่นขานรับเกณฑ์ Uptick - The Bangkok Insight",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9URzNLRmFTTnZWMklPUFF2WU5zQzhxbWVYTzNRWm05Tmstd05mSmUweXBnbE1TRjBrZ1gxejdnRFF2V3kyVWdsZzVIR1VHVGd4OS1iUktLUzdzWnBwTHRrN0F4UU9ucVhlU3hsajRWLVhIMVo1SVE?oc=5",
+            "source": "The Bangkok Insight",
+            "date": "2026-11-30T10:29:42+00:00"
+        },
+        {
             "title": "ภายใน 8 ปี ชาติเศรษฐกิจเกิดใหม่ จ่อ ‘แซงหน้า’ ชาติพัฒนาแล้ว - bangkokbiznews",
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqZnZMeVZyMFlnckE1QnQ1VlZRWDlOOE9VN2NCc2dWb2lEdmFTLVdMcnBCRmE5bnVfRkU3SUt3U3BZaE5hR25kTjRFYjJYMG9hTEtMbmUxOGZSZ3Y0TUF3eFNMMk4?oc=5",
             "source": "bangkokbiznews",
@@ -236,6 +126,12 @@
             "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GTzE1WVFtTF9wM1p3Z19xSVdBbWY1SW1ndU5scjkyRDZXVi02TDc1NUN1UmhTTG9GYlNBdU1vdXc1VEdxRVowcjN2UnJBVEhYN3dOX3k1eUkwV28?oc=5",
             "source": "pptvhd36",
             "date": "2026-11-29T01:42:00+00:00"
+        },
+        {
+            "title": "เมื่อโลกการเงินกำลังเปลี่ยน โจทย์ใหม่ ความเสี่ยงใหม่ และความร่วมมือแบบใหม่ - ธนาคารแห่งประเทศไทย",
+            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObHJuTzlJM2ctWTVXekdrNl9IQ2dkUjBkbG9aaWlUU2luUGlDbHhrb2JWZkhwWmVkQzJ4a0gxZzF4ZTNSOFZWUWRLb3QwcGYxU1NTUGdrdWxKU2xhcnJzRGpKV2JZTWpadk9TejJqZDFubUdvNTMwSXFiV1FXdDh2U3JHa0pGajVEVmJ3ZTFycWNCdndrS3FzenFlVEdid1R2VU5PSDY4LVRKR2tCTVNQaFU4ZDU5WFZKdHZNdmlGQWJ2MlMwYzJmZWJzWm9lVnhhUUdZYnhyZjNVOVE?oc=5",
+            "source": "ธนาคารแห่งประเทศไทย",
+            "date": "2026-11-27T18:18:54+00:00"
         },
         {
             "title": "มาสเตอร์พีซแห่งปี SCB WEALTH ผนึก BlackRock ติดอาวุธ 'ทายาทหมื่นล้าน' ก้าวข้ามความผันผวนโลก",
@@ -284,42 +180,6 @@
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWDhaMGE4SHMtOE1MM2pUMWVHRTFXbEJlYTA5bjNENXRQUkEyRFhwLURBb3lvbTNYLVNxOWxiby1vMGppQTZYYjBFeHVmSWhVZ251SEJhYWd4aENkTnZvSjk3Qy0zWGIzQUsyVVFwU1h1alB2aGJ6TmtjQ3pnNzk3MVBaWWpuYnctNGhiMlBnS0J5NWdIZFJlVXdvdXBENWs3V1Q5alZEdzVmUV9lOEpvSWVQOFRkUVRhSUQ4SHJ1cTE1QQ?oc=5",
             "source": "Forbes Thailand",
             "date": "2026-11-26T02:01:46+00:00"
-        },
-        {
-            "title": "มุมมืดหุ้นไทย - ข่าวหุ้นธุรกิจออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hZUhia1ljN2ZrdXZTanRGY0FfS3g4N1hoM0hWc3NydVZ4UV9Oa1R3ZjRkNlRGbXVNbjZib3pDUnQ3RTBuX0RoMExRV3pSUQ?oc=5",
-            "source": "ข่าวหุ้นธุรกิจออนไลน์",
-            "date": "2026-11-26T00:00:47+00:00"
-        },
-        {
-            "title": "หุ้นไทยวันนี้ ปิดตลาด ร่วงแรง 21.27 จุด แรงขายทำกำไรหุ้น AI-ฟันด์โฟลว์ไหลออก . “ตลาดหุ้นไทยวันนี้” (25 พ.ย.2569) ปิดตลาด ที่ 1,428.50จุด ปรับลง 23.15 จุด หรือ 1.59%โดยดัชนีทำจุดสูงสุดที่ 1,447.45จุด และจุดต่ำสุดที่ 1,427.26 จุด มีมูลค่าการซื้อขายรวม 62,004.61 ล้านบาท . นาย - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMingdBVV95cUxOV1RXSDh5cFZ6Q3RreGtYVlE1bERTUFhkMHFQRHcxTnJzTW83LWJsNGgwRlhaOWVVanRuNzRrZnk1U0Y5Y19mWUpYWnp4WTNTNDE0Sy0xNFdJbHhCY0wyMVhfTzBZRlUxeDJtUUs5bUpSLXhvQU1UQ1pmQmtNZTlYX2M5SWtSVUplQ0I5cjE4MWVlSXRteXpfM0t6Q2wxUGxKXzRMYk5qeVJjZU1HTnhtXzNmbTltM2h6c21TUVFaZ0JHMDRZVEwyc1ZMTjNTV050d3dyYUt6ZzduQnhNYTFFemhVVnNSMDAtejF2N0twNnhPcmpkNnNwRjlHbUJBQ3lHZU5hTGhuZmt2OEFzNDdJYk9EX2tuMVNvUE9sM1l2OTFnUHY0Y19jZVJpUEwwLXdPZlQyYVpCS0pkNjZ6TGtmTUo4cGZYTDJsV0s2NE5pd2JJamctTWNoYVlyUGwzYjVyVmJpMXlNSFhzZWduSkIzTnZLdkFHMkVFbm5BQWxFTVlOSVhCbGF6NWt1Tkg1MWN4WEhkOThkbVBFUjM3cDVJRWZYeWxPU0Y4WVhzaGViYjAwcS1EY05wZTZvQnUwelJMQnJPT3lCZFhfdFUxa0FUdmpranpXRldBNXVhWURtU1ZEaDNlUWZVakNMa2Nqc3ZLbXdKTzdVTTh0OWZfQTAwLVZDOC1wQjhKMlN4bmw1V2ZVUG00c0ZabHRLVVI0ME9PLXFydTRaTUZJNE9pWnFjdEhQSTJseWlLQ0liS1ZOZkNKWmJzNzJybkNBUlZfYzdldHBxenVPcEdsbGxkdWFIcUhyZXhLQTF3NVN6ei1VdUVtbUVTUmRwa19mV0RJYlRmMWVHTmF1ajFybEw2c3FvcTdCejVfT3hodzdzWmxVcHFBQmdqcVZ6N3VtcldESFAzSnNiVXNCNDhNdlZfd3BQd0FrZEpCLTNkZDQ1XzhQMDdXY2FzZGpacDdSVDNISmZwNDd2VjVGcVlvRzZxSldkZlBzdTF2d3BLVXBkWVo4RHlZaUdEMVJvbzVmTG9KbUpITTV3a3FvWV9RdW8wNC00Uy14YlJjYW1LdHRMV0ltSU5rejFpVnZhbkZjaDk1QUhqUFUwaXFJRWszeW50dV9Mb3dBZFJneDhHVlN1OVNhbUpfTFhENWpDbDlQOXEyRlJYWDZsR0o3THJ0X24xc2YtN2FBSTZwbGtqdG5Fb2hhenoyY3doVHRmMWJLSnc0Zw?oc=5",
-            "source": "Facebook",
-            "date": "2026-11-25T10:33:35+00:00"
-        },
-        {
-            "title": "“กองทุน-พร็อพ-ต่างชาติ” เทขายหุ้นไทย 5.5 พันล้าน กด SET ปิดร่วง 23 จุด - ข่าวหุ้นธุรกิจออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaRldTWmJZZXl6RW1CelJwWVRCZGZIMkpJSGkza1dIWVo1aXRGV2xrQUVQTjBtd2VEREw1TWZ1RDFNNkRyaEhpWjcwU1BzLW8?oc=5",
-            "source": "ข่าวหุ้นธุรกิจออนไลน์",
-            "date": "2026-11-25T10:26:05+00:00"
-        },
-        {
-            "title": "EXIM BANK เปิดเวที The EXIMNOMICS 2026 ถอดรหัสเศรษฐกิจโลก - มิติหุ้น",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1scWpWbU9TUEp2SUpNdDBhWXFoNWtyaFM4ZHE1TF8yYnB4bTY3MWY0Qm02d2RsUVVfa3V2NWxXb2Y0NmZtY19CUlBXWEwzSFlRSC1WZkNB?oc=5",
-            "source": "มิติหุ้น",
-            "date": "2026-11-25T10:20:45+00:00"
-        },
-        {
-            "title": "คลัง-ตลท. ชี้จุดเปลี่ยนเศรษฐกิจโลก แนะไทยเร่งปั้น Growth ใหม่ ฝ่า 4 คลื่นดิสรัป : อินโฟเควสท์ - สำนักข่าวอินโฟเควสท์",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9USHhDdmw1MTNCdHc3dTA2NnNkQWZTYVgtek9ad0ZxNWI0QW1Qbk5HZmVPaXRyQkVfTXRQQmE3WXNkdC1KZWlEaTZDb3JCYTI0?oc=5",
-            "source": "สำนักข่าวอินโฟเควสท์",
-            "date": "2026-11-25T08:52:29+00:00"
-        },
-        {
-            "title": "SCB EIC มองเศรษฐกิจโลกเติบโต2.6% ในปี 2569 และ 2.7% ในปี 2570 - Thunhoon",
-            "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FcVNYRG04Qlo4cUNDTERKM3ducVQzcFcyNEhTV3l2eDh0SlVBZ1k5SXdNYXc4YlhaZy1TNWU5Vll3Y1k0TF9sMQ?oc=5",
-            "source": "Thunhoon",
-            "date": "2026-11-25T07:06:54+00:00"
         }
     ]
 }
