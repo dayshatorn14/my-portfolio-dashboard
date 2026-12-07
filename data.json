@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-04T23:49:43.015984+07:00",
+    "last_updated": "2026-12-07T19:40:27.554866+07:00",
     "summary": {
-        "total_value_thb": 31302.056653360454,
-        "total_profit_thb": 2285.0964402306126,
-        "total_profit_percent": 7.875037300415198
+        "total_value_thb": 31209.7836809431,
+        "total_profit_thb": 2199.849363275487,
+        "total_profit_percent": 7.583089776027988
     },
     "assets": [
         {
@@ -37,170 +37,48 @@
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.610173129780108,
-            "total_value_thb": 10315.018842564496,
-            "profit_thb": 315.0192916044962,
-            "profit_percent": 3.150193057501231
+            "current_price_thb": 11.511375469580514,
+            "total_value_thb": 10227.242397272212,
+            "profit_thb": 227.24284631221235,
+            "profit_percent": 2.272428565163256
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3778.800048828125,
-            "cost_per_unit_thb": 136147.99055957794,
-            "current_price_thb": 128290.26454071049,
-            "total_value_thb": 1873.037862294373,
-            "profit_thb": -114.72279987546494,
-            "profit_percent": -5.7714594145471025
+            "current_price_usd": 3783.10009765625,
+            "cost_per_unit_thb": 135666.76484298706,
+            "current_price_thb": 127982.2832307741,
+            "total_value_thb": 1868.5413351693019,
+            "profit_thb": -112.19343153830914,
+            "profit_percent": -5.6642329616295735
         }
     ],
     "ai_analysis": {
-        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ความเคลื่อนไหวด้านนโยบายการค้าและภาษี:</b> แรงกดดันจากประเด็นกำแพงภาษีสหรัฐฯ 18% ส่งผลให้ตลาดผันผวน แต่นักวิเคราะห์มองเป็นจังหวะ Buy on Dip ในหุ้นที่มีห่วงโซ่อุปทานแข็งแกร่ง</li><li><b>กระแสเงินทุนต่างชาติและเก็งกำไรดัชนี:</b> แม้ต่างชาติจะขายสุทธิในระยะสั้น แต่สภาพคล่องในตลาดยังสูง พร้อมแรงเก็งกำไรในกลุ่มหุ้นที่มีโอกาสเข้าคำนวณ SET50 รอบใหม่ที่จะได้รับเม็ดเงินหนุนจากกองทุน</li><li><b>เมกะเทรนด์ AI และตลาดหุ้นสหรัฐฯ:</b> การจับตาถ้อยแถลงของซีอีโอ Nvidia และตัวเลขการจ้างงานสหรัฐฯ ยังคงเป็นปัจจัยชี้นำทิศทางสินทรัพย์เสี่ยงและดัชนี S&P 500</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>แรงกดดันจากค่าเงินดอลลาร์และตัวเลขเศรษฐกิจ:</b> การรอคอยตัวเลขการจ้างงานสหรัฐฯ ทำให้นักลงทุนชะลอการเข้าซื้อ ส่งผลให้ราคาทองคำเผชิญแรงขายทำกำไรระยะสั้น</li><li><b>แรงหนุนจากความเสี่ยงภูมิรัฐศาสตร์และการค้า:</b> ความไม่แน่นอนของนโยบายกีดกันทางการค้ายังเป็นปัจจัยพยุงให้ทองคำเป็นสินทรัพย์กระจายความเสี่ยงที่สำคัญในระยะกลางและยาว</li></ul>",
-        "recommendations": {
-            "SCB": {
-                "action": "HOLD",
-                "reason": "กำไรปัจจุบันโดดเด่นถึง 13.60% แนะนำถือต่อเพื่อรับเงินปันผลระดับสูงและรอความชัดเจนของทิศทางเศรษฐกิจในประเทศ"
-            },
-            "SIRI": {
-                "action": "HOLD",
-                "reason": "ราคาทรงตัวเท่าทุน แนะนำถือรอการฟื้นตัวของภาคอสังหาริมทรัพย์และผลตอบแทนจากอัตราเงินปันผลที่ยังจูงใจ"
-            },
-            "OSP": {
-                "action": "HOLD",
-                "reason": "สร้างผลกำไรสูงถึง 38.54% แนะนำถือต่อพร้อมตั้งจุด Trailing Stop เพื่อล็อกกำไรตามทิศทางการบริโภคที่ฟื้นตัว"
-            },
-            "K-US500XUH": {
-                "action": "BUY",
-                "reason": "มีกำไร 3.15% และได้ประโยชน์ต่อเนื่องจากโมเมนตัมกลุ่มเทคโนโลยี-AI ของสหรัฐฯ แนะนำทยอยสะสมเพิ่มเพื่อการเติบโตระยะยาว"
-            },
-            "MTS-GOLD": {
-                "action": "BUY",
-                "reason": "ติดลบ 5.77% ในช่วงพักฐาน ถือเป็นจังหวะ Buy on Dip เพื่อถัวเฉลี่ยต้นทุนและเสริมเกราะป้องกันความเสี่ยงด้านภาษีและการค้าโลก"
-            }
-        },
-        "daily_picks": [
-            {
-                "symbol": "CPN",
-                "name": "บริษัท เซ็นทรัลพัฒนา จำกัด (มหาชน)",
-                "reason": "ได้รับอานิสงส์จากการเดินหน้าแผนขยายโรงแรม-รีโนเวทศูนย์การค้าตามหัวเมืองใหญ่ และการฟื้นตัวของการบริโภคในประเทศ",
-                "tag": "Growth"
-            },
-            {
-                "symbol": "DELTA",
-                "name": "บริษัท เดลต้า อีเลคโทรนิคส์ (ประเทศไทย) จำกัด (มหาชน)",
-                "reason": "รับแรงหนุนเชิงบวกตามกระแสเมกะเทรนด์ AI ของโลก และความต้องการด้าน Power Supply ใน Data Center ที่ยังเติบโตสูง",
-                "tag": "Tech"
-            }
-        ]
+        "market_analysis": "Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.8-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 33.984908296s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-3.8-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 33\n}\n]",
+        "recommendations": {},
+        "daily_picks": []
     },
-    "global_watchlist": [
-        {
-            "symbol": "NVDA",
-            "name": "NVIDIA Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำเทคโนโลยีชิป AI โลกที่ได้อานิสงส์สูงสุดจากการขยายโครงสร้างพื้นฐาน Data Center และ Generative AI",
-            "category": "Tech"
-        },
-        {
-            "symbol": "MSFT",
-            "name": "Microsoft Corporation",
-            "exchange": "NASDAQ",
-            "reason": "มีระบบนิเวศคลาวด์ Azure ที่แข็งแกร่งและการผสาน Generative AI เข้ากับซอฟต์แวร์ระดับองค์กรอย่างมีประสิทธิภาพ",
-            "category": "Tech"
-        },
-        {
-            "symbol": "TSM",
-            "name": "Taiwan Semiconductor Manufacturing Co.",
-            "exchange": "NYSE",
-            "reason": "โรงหล่อชิปขั้นสูงอันดับหนึ่งของโลกที่มีอำนาจการต่อรองราคาสูงและเป็นหัวใจหลักของซัพพลายเชน AI",
-            "category": "Semiconductor"
-        },
-        {
-            "symbol": "ASML",
-            "name": "ASML Holding N.V.",
-            "exchange": "NASDAQ",
-            "reason": "ผู้ผูกขาดเครื่องผลิตชิปด้วยแสง EUV ชั้นสูงระดับโลก ได้รับประโยชน์ระยะยาวจากการแข่งขันขยายโรงงานผลิตชิป",
-            "category": "Semiconductor"
-        },
-        {
-            "symbol": "AMZN",
-            "name": "Amazon.com, Inc.",
-            "exchange": "NASDAQ",
-            "reason": "การฟื้นตัวของ AWS ร่วมกับการนำ AI มาเพิ่มประสิทธิภาพมาร์จินของธุรกิจอีคอมเมิร์ซและโฆษณาดิจิทัล",
-            "category": "Consumer Discretionary"
-        },
-        {
-            "symbol": "GOOGL",
-            "name": "Alphabet Inc.",
-            "exchange": "NASDAQ",
-            "reason": "รายได้โฆษณาแข็งแกร่ง มีฐานข้อมูลมหาศาลและการพัฒนาโมเดล AI ล้ำหน้าพร้อมการประเมินมูลค่าที่ไม่แพงเกินไป",
-            "category": "Communication Services"
-        },
-        {
-            "symbol": "LLY",
-            "name": "Eli Lilly and Company",
-            "exchange": "NYSE",
-            "reason": "ผู้นำตลาดยารักษาโรคเบาหวานและยาลดน้ำหนักกลุ่ม GLP-1 ที่มีความต้องการทั่วโลกสูงและมีสิทธิบัตรคุ้มครองยาวนาน",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "NVO",
-            "name": "Novo Nordisk A/S",
-            "exchange": "NYSE",
-            "reason": "ผู้นำตลาดยารักษาโรคอ้วนและเบาหวานในยุโรป มีกระแสเงินสดแข็งแกร่งและฐานลูกค้าระดับโลกที่เติบโตต่อเนื่อง",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "JPM",
-            "name": "JPMorgan Chase & Co.",
-            "exchange": "NYSE",
-            "reason": "สถาบันการเงินที่แข็งแกร่งที่สุดในสหรัฐฯ ได้ประโยชน์จากอัตราดอกเบี้ยระดับสูงและธุรกิจวาณิชธนกิจที่ฟื้นตัว",
-            "category": "Financials"
-        },
-        {
-            "symbol": "7203.T",
-            "name": "Toyota Motor Corporation",
-            "exchange": "Tokyo Stock Exchange",
-            "reason": "ยอดขายรถยนต์ไฮบริดเติบโตโดดเด่นท่ามกลางการชะลอตัวของ EV ทั่วโลก มีกระแสเงินสดและงบดุลที่มั่นคง",
-            "category": "Automotive"
-        },
-        {
-            "symbol": "0700.HK",
-            "name": "Tencent Holdings Limited",
-            "exchange": "HKEX",
-            "reason": "หุ้นเทคโนโลยีชั้นนำของจีนที่ฟื้นตัวเด่น ได้ประโยชน์จากธุรกิจเกม คลาวด์ และมาตรการกระตุ้นเศรษฐกิจของจีน",
-            "category": "Tech"
-        },
-        {
-            "symbol": "DELTA.BK",
-            "name": "Delta Electronics (Thailand) PCL",
-            "exchange": "SET",
-            "reason": "รับอานิสงส์ตรงจากกระแส AI และ Data Center ระดับโลกผ่านระบบบริหารจัดการพลังงาน เป็นหุ้นแกร่งของไทย",
-            "category": "Electronics"
-        },
-        {
-            "symbol": "BDMS.BK",
-            "name": "Bangkok Dusit Medical Services PCL",
-            "exchange": "SET",
-            "reason": "หุ้น Defensive คุณภาพสูง เติบโตจากการท่องเที่ยวเชิงการแพทย์และสังคมสูงวัย ต้านทานความผันผวนทางเศรษฐกิจได้ดี",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "BTC",
-            "name": "Bitcoin",
-            "exchange": "Crypto",
-            "reason": "ทองคำดิจิทัลที่สถาบันการเงินยอมรับ มีเม็ดเงินไหลเข้าสม่ำเสมอผ่าน Spot ETF ทั่วโลก และปริมาณซัพพลายที่จำกัด",
-            "category": "Digital Asset"
-        },
-        {
-            "symbol": "ETH",
-            "name": "Ethereum",
-            "exchange": "Crypto",
-            "reason": "โครงสร้างพื้นฐานหลักของ Decentralized Finance (DeFi) และสินทรัพย์จริงบนบล็อกเชน (RWA) ที่มี Spot ETF สนับสนุน",
-            "category": "Digital Asset"
-        }
-    ],
+    "global_watchlist": [],
     "news": [
+        {
+            "title": "\"ดาวฟิวเจอร์\" บวกเล็กน้อย จับตาดอกเบี้ยเฟด-ตัวเลขเงินเฟ้อ ...",
+            "url": "https://www.kaohoon.com/news/887480",
+            "source": "ข่าวหุ้นธุรกิจออนไลน์",
+            "date": "2026-12-07T12:16:00+00:00"
+        },
+        {
+            "title": "จับตาโมเดล'หุ้นสหรัฐ'เทรด23ชม. 3 บิ๊กตลาดทุนไทย ประสานเสียงไร้ ...",
+            "url": "https://www.bangkokbiznews.com/finance/stock/1263814",
+            "source": "กรุงเทพธุรกิจ",
+            "date": "2026-12-07T06:56:00+00:00"
+        },
+        {
+            "title": "ตลาดหุ้นสหรัฐขยายเวลาเทรด จับตาแรงกระเพื่อมตลาดเอเชีย",
+            "url": "https://www.dailynews.co.th/news/6420592/",
+            "source": "เดลินิวส์",
+            "date": "2026-12-07T01:26:00+00:00"
+        },
         {
             "title": "หุ้นไทย พ.ย. 69 ร่วง 3.2% ต่างชาติขาย 9 พันล้าน แต่เทรดคึกคักพุ่ง 96%",
             "url": "https://www.msn.com/th-th/news/other/หุ้นไทย-พย-69-ร่วง-32-ต่างชาติขาย-9-พันล้าน-แต่เทรดคึกคักพุ่ง-96/ar-AA2iQVVV",
@@ -302,24 +180,6 @@
             "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqZnZMeVZyMFlnckE1QnQ1VlZRWDlOOE9VN2NCc2dWb2lEdmFTLVdMcnBCRmE5bnVfRkU3SUt3U3BZaE5hR25kTjRFYjJYMG9hTEtMbmUxOGZSZ3Y0TUF3eFNMMk4?oc=5",
             "source": "bangkokbiznews",
             "date": "2026-11-30T03:30:00+00:00"
-        },
-        {
-            "title": "KKP เตือนหุ้นไทยฟื้นยังไม่พอ จี้ บจ.เร่งเพิ่ม ROE ดัน EPS สร้างผลตอบแทนโต - ข่าวหุ้นธุรกิจออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyak5waU9Kbnk5anVGTjNRRGs4a3JRUGxqS1VVYzZnNE5mWTNZSEtBQ0d0WHNQaFVkUGpXTlNieWhhY0ZlaU55YlM2Zw?oc=5",
-            "source": "ข่าวหุ้นธุรกิจออนไลน์",
-            "date": "2026-11-29T05:35:11+00:00"
-        },
-        {
-            "title": "เงินบาททะลุ 34 บาท หุ้นไทยดิ่งต่ำสุดรอบ 8 เดือน จับตาทิศทางตลาดสัปดาห์หน้า - pptvhd36",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GTzE1WVFtTF9wM1p3Z19xSVdBbWY1SW1ndU5scjkyRDZXVi02TDc1NUN1UmhTTG9GYlNBdU1vdXc1VEdxRVowcjN2UnJBVEhYN3dOX3k1eUkwV28?oc=5",
-            "source": "pptvhd36",
-            "date": "2026-11-29T01:42:00+00:00"
-        },
-        {
-            "title": "เมื่อโลกการเงินกำลังเปลี่ยน โจทย์ใหม่ ความเสี่ยงใหม่ และความร่วมมือแบบใหม่ - ธนาคารแห่งประเทศไทย",
-            "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObHJuTzlJM2ctWTVXekdrNl9IQ2dkUjBkbG9aaWlUU2luUGlDbHhrb2JWZkhwWmVkQzJ4a0gxZzF4ZTNSOFZWUWRLb3QwcGYxU1NTUGdrdWxKU2xhcnJzRGpKV2JZTWpadk9TejJqZDFubUdvNTMwSXFiV1FXdDh2U3JHa0pGajVEVmJ3ZTFycWNCdndrS3FzenFlVEdid1R2VU5PSDY4LVRKR2tCTVNQaFU4ZDU5WFZKdHZNdmlGQWJ2MlMwYzJmZWJzWm9lVnhhUUdZYnhyZjNVOVE?oc=5",
-            "source": "ธนาคารแห่งประเทศไทย",
-            "date": "2026-11-27T18:18:54+00:00"
         }
     ]
 }
