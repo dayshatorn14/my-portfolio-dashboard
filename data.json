@@ -1,66 +1,130 @@
 {
-    "last_updated": "2026-12-07T19:40:27.554866+07:00",
+    "last_updated": "2026-12-08T20:59:34.071336+07:00",
     "summary": {
-        "total_value_thb": 31209.7836809431,
-        "total_profit_thb": 2199.849363275487,
-        "total_profit_percent": 7.583089776027988
+        "total_value_thb": 31223.584568127328,
+        "total_profit_thb": 2213.6502504597156,
+        "total_profit_percent": 7.630662745456681
     },
     "assets": [
         {
             "symbol": "SCB",
             "shares": 100,
             "cost_per_unit_thb": 136.0,
-            "current_price_thb": 154.5,
-            "total_value_thb": 15450.0,
-            "profit_thb": 1850.0,
-            "profit_percent": 13.602941176470587
+            "current_price_thb": 155.0,
+            "total_value_thb": 15500.0,
+            "profit_thb": 1900.0,
+            "profit_percent": 13.970588235294118
         },
         {
             "symbol": "SIRI",
             "shares": 2000,
             "cost_per_unit_thb": 1.41,
-            "current_price_thb": 1.409999966621399,
-            "total_value_thb": 2819.999933242798,
-            "profit_thb": -6.67572021484375e-05,
-            "profit_percent": -2.367276671930408e-06
+            "current_price_thb": 1.4299999475479126,
+            "total_value_thb": 2859.999895095825,
+            "profit_thb": 39.999895095825195,
+            "profit_percent": 1.418435996305858
         },
         {
             "symbol": "OSP",
             "shares": 40,
             "cost_per_unit_thb": 15.23,
-            "current_price_thb": 21.100000381469727,
-            "total_value_thb": 844.0000152587891,
-            "profit_thb": 234.80001525878902,
-            "profit_percent": 38.54235312849458
+            "current_price_thb": 21.600000381469727,
+            "total_value_thb": 864.0000152587891,
+            "profit_thb": 254.80001525878902,
+            "profit_percent": 41.82534721910522
         },
         {
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.511375469580514,
-            "total_value_thb": 10227.242397272212,
-            "profit_thb": 227.24284631221235,
-            "profit_percent": 2.272428565163256
+            "current_price_thb": 11.400262450234314,
+            "total_value_thb": 10128.524413018346,
+            "profit_thb": 128.52486205834612,
+            "profit_percent": 1.285248678296268
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3783.10009765625,
+            "current_price_usd": 3788.199951171875,
             "cost_per_unit_thb": 135666.76484298706,
-            "current_price_thb": 127982.2832307741,
-            "total_value_thb": 1868.5413351693019,
-            "profit_thb": -112.19343153830914,
-            "profit_percent": -5.6642329616295735
+            "current_price_thb": 128154.81128454581,
+            "total_value_thb": 1871.0602447543688,
+            "profit_thb": -109.67452195324222,
+            "profit_percent": -5.537062498051864
         }
     ],
     "ai_analysis": {
-        "market_analysis": "Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.8-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 33.984908296s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-3.8-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 33\n}\n]",
-        "recommendations": {},
-        "daily_picks": []
+        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> แรงซื้อสุทธิจากนักลงทุนต่างชาติและรายย่อยกว่า 2.1 พันล้านบาท หนุน SET ปิดบวก พร้อมแรงรีบาวด์ของหุ้นกลุ่มอิเล็กทรอนิกส์ตามทิศทางฟิวเจอร์สสหรัฐฯ และโอกาสการลงทุนในอุตสาหกรรมใหม่อย่าง MRO</li><li><b>ปัจจัยกดดัน:</b> ทิศทางดอกเบี้ยโลกที่มีแนวโน้มยืนสูง/ขาขึ้น กดดันเงินทุนไหลออกและค่าเงินบาท รวมถึงความเปราะบางของเศรษฐกิจไทยจากหนี้ครัวเรือนสูงและความเสี่ยงกำแพงภาษีสหรัฐฯ</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยกดดัน:</b> กระแสดอกเบี้ยโลกขาขึ้นและทิศทางนโยบายการเงินตึงตัวของประเทศแกนนำ ส่งผลให้ต้นทุนค่าเสียโอกาสในการถือครองทองคำเพิ่มสูงขึ้น</li><li><b>ปัจจัยหนุน:</b> ความไม่แน่นอนทางภูมิรัฐศาสตร์โลก และสัญญาณเตือนจาก OECD ว่ามาตรการกระตุ้นเศรษฐกิจเริ่มจำกัด ยังเป็นแรงหนุนสินทรัพย์ปลอดภัยในระยะยาว</li></ul>",
+        "recommendations": {
+            "SCB": {
+                "action": "HOLD",
+                "reason": "กำไรคงที่ระดับ +13.97% ควรถือครองรับเงินปันผลต่อเนื่อง ท่ามกลางภาวะดอกเบี้ยที่ยังเอื้อต่อส่วนต่างรายได้ดอกเบี้ยสุทธิของธนาคารขนาดใหญ่"
+            },
+            "SIRI": {
+                "action": "HOLD",
+                "reason": "ถือรับเงินปันผลยีลด์สูง แม้ระยะสั้นอาจเผชิญแรงกดดันจากกำลังซื้อและหนี้ครัวเรือนในประเทศ"
+            },
+            "OSP": {
+                "action": "SELL",
+                "reason": "แนะนำทยอยขายทำกำไร (Lock-in profit) หลังผลตอบแทนพุ่งแตะ +41.83% เพื่อลดความเสี่ยงจากภาวะบริโภคในประเทศที่ฟื้นตัวกระจุกตัว"
+            },
+            "K-US500XUH": {
+                "action": "HOLD",
+                "reason": "ถือครองต่อเนื่องเพื่อเกาะกระแสการเติบโตของธีม AI สหรัฐฯ และช่วยกระจายความเสี่ยงจากตลาดในประเทศ"
+            },
+            "MTS-GOLD": {
+                "action": "HOLD",
+                "reason": "แม้มีผลขาดทุน -5.54% จากแรงกดดันดอกเบี้ยขาขึ้น แต่ควรถือเป็นสัดส่วนป้องกันความเสี่ยงจากวิกฤตภูมิรัฐศาสตร์โลก"
+            }
+        },
+        "daily_picks": [
+            {
+                "symbol": "DELTA",
+                "name": "Delta Electronics (Thailand)",
+                "reason": "ได้รับอานิสงส์โดยตรงจากแรงรีบาวด์ของกลุ่มเทคโนโลยีตามตลาดฟิวเจอร์สสหรัฐฯ และเมกะเทรนด์โครงสร้างพื้นฐาน AI โลก",
+                "tag": "Tech"
+            },
+            {
+                "symbol": "AOT",
+                "name": "Airports of Thailand",
+                "reason": "ได้ประโยชน์จากแนวโน้มการเติบโตของอุตสาหกรรมซ่อมบำรุงอากาศยาน (MRO) และการฟื้นตัวของภาคการท่องเที่ยวและการเดินทาง",
+                "tag": "Value"
+            }
+        ]
     },
     "global_watchlist": [],
     "news": [
+        {
+            "title": "‘สุรเกียรติ์’ เปิดโจทย์ใหญ่เศรษฐกิจไทยปี 2570 รับมือโลกขับเคลื่อนด้วย AI และเกมมหาอำนาจ - bangkokbiznews",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlZzhiNjdJYTBoM0NEYjEwTFBmLTgyMWR1LUlQZUx5YkxCM1F0cGhEbkVjZjE2WjNaTjU1alBsM3VKTlB3SGRiZVU2cUtZUTZiXzhuTXJVblFfN3pyd05YVHZEZTJrRnNu?oc=5",
+            "source": "bangkokbiznews",
+            "date": "2026-12-08T12:20:00+00:00"
+        },
+        {
+            "title": "“ต่างชาติ-รายย่อย” เคาะซื้อหุ้นไทย 2.1 พันล้าน ดัน SET ปิดบวก 0.35 จุด - ข่าวหุ้นธุรกิจออนไลน์",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qNDVmTDEyZXNDcktfOEtwLVR3Q092WDlVSXlvTUZUdjRSVVk5VVNUMHBLSEVfUTVUNWUtSjJqdHlhSXhtLUN5SE1NZExMU0U?oc=5",
+            "source": "ข่าวหุ้นธุรกิจออนไลน์",
+            "date": "2026-12-08T10:41:19+00:00"
+        },
+        {
+            "title": "หุ้นไทย ปิดบวก 0.35 จุด รับแรงรีบาวด์กลุ่มอิเล็กฯ ตามตลาดฟิวเจอร์สหรัฐ จับตา Dot Plot ปี 70 - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT3cxSjZJWlB6WWVhZ1diM1h1YjFWb1FRaEZwYmwtdmY3MjUzR1NYYUlxOGVQWjd0U0stUF9hUFBTQWkyQzlaUXJUTlgxQjJCRmpDUXlkRU1nOXNZdk5VTUtkaUs2eGNoSWl4TUgtT3N1cXFXbm5xcXJjLWpUQ2hvTQ?oc=5",
+            "source": "LINE TODAY",
+            "date": "2026-12-08T10:40:41+00:00"
+        },
+        {
+            "title": "OECD มองเศรษฐกิจโลกโต แต่กระสุนใกล้หมด - TNN Thailand",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kb2ZfYVUtVXJEVjBRQy1YcXBNdnNPSnRoYlp6Q2xPbXlLRGJOZzRtay0tVzEwcTV2Q0kyenJFd19IUnhDMUkweTJsajlZb0dfenhZLXZhU1EySlVvLTNN?oc=5",
+            "source": "TNN Thailand",
+            "date": "2026-12-08T04:47:28+00:00"
+        },
+        {
+            "title": "ดอกเบี้ยโลกขาขึ้นไทยต้องรับแรงกระแทกให้ดี  | บทบรรณาธิการกรุงเทพธุรกิจ\n.\nความเคลื่อนไหวที่น่าสนใจ และจับตาเป็นอย่างยิ่งในภาพใหญ่เศรษฐกิจโลก หนีไม่พ้นเรื่อง ‘ทิศทางดอกเบี้ยโลก’ ที่กำลังเข้าสู่ยุค “ขาขึ้น” นี่ไม่ใช่แค่โจทย์ใหญ่ของธนาคารกลางแต่ละประเทศ แต่กำลังกลายเป็นแรงกดดันระลอกใหม่ต่อเศรษฐกิจโลก\n.\nทั้งตลาดเงิน ตลาดทุน ค่าเงิน ตลาดพันธบัตร ตลอดจนต้นทุนทางการเงินของภาคธุรกิจและภาระหนี้ภาครัฐ เมื่อประเทศเศรษฐกิจหลัก ทยอยปรับขึ้นดอกเบี้ย ขณะที่ไทยยังจำเป็นต้องรักษาระดับดอกเบี้ยต่ำเพื่อประคองเศรษฐกิจที่ฟื้นตัวไม่ทั่วถึง จุดสำคัญอยู่ตรงนี้ เพราะเมื่อส่วนต่างดอกเบี้ยกว้างขึ้น อาจทำให้เงินทุนย้ายออกจากตลาดไทย ค่าเงินบาทโดนกดดัน ต้นทุนประเทศสูงขึ้น แม้ธนาคารแห่งประเทศไทย (ธปท.) จะยังไม่ปรับดอกเบี้ยนโยบายก็ตาม\n.\nสิ่งที่ไทยต้องตระหนักให้มาก คือ เศรษฐกิจวันนี้เปราะบางมากกว่าอดีต ทั้งจากภาระหนี้ครัวเรือนและภาคธุรกิจที่อยู่ในระดับสูง การฟื้นตัวที่กระจุกตัว ตลอดจนดุลบัญชีเดินสะพัดที่ไม่แข็งแกร่งเหมือนเดิม การลงทุนและการนำเข้าสินค้าทุน โดยเฉพาะเทคโนโลยีและโครงสร้างพื้นฐาน AI ยังต้องใช้เงินทุนจำนวนมาก - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMinAhBVV95cUxNdjIxOWctdHJhTjkzWmN2ZkU4a3ozejJfbS1BaHF3N2QwYk5IUFZWUGY3VkR6WFVNQnBod0I4dms2eTBYdmdTbWQ3TGdpWVkzNG9fa2xKUmNvT2FUN29OZ3BQc0Mwa3hmZVdGR3M5d3dNQ25lem41VTFIemNDZ2tYUFlXNk1XUnJKNjBtTkc4V2VsQW1vd3BBaDFtemRuQ3M0YndMWFVvRVZwalNIcVV6dG0xM0szdDhIRk1xU1A2cWxpU1BzUUdLTFR4Z21DWXlEQlRvUzlGeHpQQ1NOb0dHcUhwT3hNLVM0SzkwTENTdzJrUWt3ZGxFUEw1Z2hpNHBXUEV2OEFPa1dsMHlKeHhoUFJLRnVudVJfYzVIeS1hTGxZYndyb0UzS2UtckVMdkdFWUpYenN3WWNVUnhNZlB5SDBNLWpHckR1QTBwZDgxclpHcEE4UF9qSHZEd2pTNEFGR1ZSM25Ed2JIbHdIaUcxUC1KX0RHbnRMX1BwcUNzdGhpaGljTFBYam1FVjdtbk1jRFF5ZEtrQk9LbUdJVEFwTmNBUkJYcjEzd2NyUWx0MElBdHJUdlUzX01jV2EtS2hZTDhuMVJlNF9DcFlIMzdsN3NKcE40UDRVNXpJR09PV3VyUVVoWXhwU1hwZmFPY2hqVFlBbzQtUXktT2luS19ialRnTFpGYXZPRm5lOWdCVUZXOWRseUZLMEt2UlJDbjJ0NzU4MGFyMF9jOVAyYkI5bHhIVHo0aGgtME8wSkdfbzNaWVFnYjROWkhudW9nbXdZRXdTbU9xR2Y0MVlaOThCQUZGQ2tsd0otYjRBeDB2NUpwdnpJWGNXb2FzMHVldllFMHI2Q09TWFdsNDgxMzBHbExkRkt6NDJHZV9HVzdxZ3htNmh3Wm9yNjg3T21IcGJaX2ZFeTlIUDlHLVUtbWxFOVdxaDZMaTF0YW1NMEV6Z3F2XzdCZXMzSVhTWjFVT2NzckdnTXVCX3NkdEJNaXUycThFNDVhSVRDT2o4aVhxa0tfNF9ncVNZc0pfZnJfeWpmYjIxc0Y5Qk1GaEJKdjFJRHpLVXNiMWxuUktzQ2tkUzFxUjNOb3p5ZGptek5fNjJVQ1JlM25KdGJuVFdoRmZRbHVxeGR1NmZxQ2dKdlItMXl5LVp6YTNULWRyV2d4WGU2M3VQa0FWUVc3eGI1WElKekk3TmFwS1ctTkxCZU1xLVZnN3p6c1NKSGx2WnNUajlYdGhna2dXU19vVFBqcW1mS1htOHU1N1pWYUdldTBMSVNidDRHd3VxTk1pdXVrOVdZaXM0cXNJY1czdFAzUjZzTjJLcjlxSFhqbXdDTmNZTDVRMnNfNlo5SU5UM1c4MXNjY1ZvZ2Y4SDR1eWNZU042bWE5S2Y3ZkI1UVR6Sw?oc=5",
+            "source": "Facebook",
+            "date": "2026-12-07T23:00:02+00:00"
+        },
         {
             "title": "\"ดาวฟิวเจอร์\" บวกเล็กน้อย จับตาดอกเบี้ยเฟด-ตัวเลขเงินเฟ้อ ...",
             "url": "https://www.kaohoon.com/news/887480",
@@ -72,6 +136,12 @@
             "url": "https://www.bangkokbiznews.com/finance/stock/1263814",
             "source": "กรุงเทพธุรกิจ",
             "date": "2026-12-07T06:56:00+00:00"
+        },
+        {
+            "title": "เปิด 6 หุ้นไทยเชื่อมโยงธุรกิจ MRO ชิงโอกาสเติบโตอุตสาหกรรมซ่อมเครื่องบิน - bangkokbiznews",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CM0tOZnVNRDhFUlBUMzBvMW84bXZ2VXlYTklMLWN4ajFrNUtPQ1JFbEhFUER6blNkUzZid2NuZ1hpVXVCeG9QN3R6VEFxazJHRXlEN1BCOEhCTUhOcnBsZDVR?oc=5",
+            "source": "bangkokbiznews",
+            "date": "2026-12-07T01:30:00+00:00"
         },
         {
             "title": "ตลาดหุ้นสหรัฐขยายเวลาเทรด จับตาแรงกระเพื่อมตลาดเอเชีย",
@@ -144,42 +214,6 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ed2lVZFdTR1pTdS1DSXJ6MWIwWmJvc1VZMk9fUGlUMkJDbnVybWxGQ2FmRTNCVmp2cDFSVjd2bFpVcG1Vc0RjVlZWZzNfbDFDN0xBSmhlaFZtZw?oc=5",
             "source": "แนวหน้า",
             "date": "2026-12-01T04:22:27+00:00"
-        },
-        {
-            "title": "Uptick รีเทิร์น! หุ้นไทยไปได้แค่ไหน - ข่าวหุ้นธุรกิจออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HYndPSHFQcE82NlJTWnBFNFRfeVNjdmxuM0FlTjN1RFd2djFQeXBrOHZjblRTaWxfdWNWUzFxMEdsbXpJY2JVQTNFRnc0dw?oc=5",
-            "source": "ข่าวหุ้นธุรกิจออนไลน์",
-            "date": "2026-11-30T23:30:39+00:00"
-        },
-        {
-            "title": "ศก.โลกจ่อ ‘พลิกขั้ว’ ใน 8 ปี! ชาติ EM จ่อแซงชาติพัฒนาแล้ว BRICS+ จ่อครอง GDP โลก 40% อินเดียคาดโตทะยาน 5.5 เท่า . รายงานคาดการณ์ระยะยาวของ “สถาบันวิจัย BRICS+ Thinking” ระบุว่า “กลุ่มประเทศเศรษฐกิจเกิดใหม่” จะมีสัดส่วน GDP เกินครึ่งหนึ่งของเศรษฐกิจโลกภายในปี 20 - Facebook",
-            "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxNU2JocUhVay1kX3E3QWNzZk9CUzdFc3hVcTQzOHY1eVZzWUdpenlSeUI0TWdELV9PRDhYWTdvdTY1NGo1Yk1FV0N0bGU3dDdMc1MzdFQ2NnJBMWxPYjFqUWlGTHpLV0JLNWY3OWd1LVRRbkU4Z2pKTEV0NkkwejZvVUpuenZ6alpvUjVMOG5GM1EyLUNqSVRJSDl3b01xM0NmaGlSd3FQd1JNb3QwZ0k0aUtONEozbC16RzhDS1k1OTVxUmJWR1lqOW9tUktUd0pVaVozMVlOcF9CQ1VFTS1FV2JlMnVLU3dERE15TVYzcVltT2NoUDc2eW4yRHVVWXZ3QXh2REdZVlhyUGg3bTAtZjNYRVJ0ajNIeUMtS21tQkZwb3VmVjRPLXNlVXdqdV8wUmhKMEpZSGVSQk5jRjJKVkNoNVFqVlF1NjVoVzk2OVV4LTRwUTBzSTV4TTE1R0luN3NWV0NnRFRkWjZyOFZ1RllWN2ppRUlfZGh5a05xUEhuMG1YSUZYV3ZXVUZNMk1MOWpidDlCWk9KVnRRZFBTRThDVU1GWkVPUDZzRjZPbUhoVFA1NnBmZFh3ZXVzYTNjQk5RX2JFOVc0M1VuNDI4RHlJV1QxZUxXMGxBbkZUcTFfY0ZVcTk5NWxNdFBaUTQ5c2Nxb3kwQ19UYlRVdjJ4TGVyZUtQWVdVdHhjMW5YdmxlTzJXLUo0eWZkZDdFLU1VdlUya2JKcXFDSmZSbzZMMkxNQVZ4SEZkQjBBSnlMVG5pWVpNR2VwV2tSSmNtc1JDM3NVTTN5LVBwVDdJQlpGTHFCYjg3QUdNU1lfeVd4bEltbmQxajZfdUtQZkZ5bFptR2NoRXJlTExZaHBWTkpSeV84Z2ppU0tPS0ZPdzktcnI3dlZWeDdYdEFVRGNtekV6VmFOak1EbUtJaE1pcjNVUS1jQlIzMVA3QloyQlFWdGxwZ19UNjBEWW1ocGVDVnZWdS1HelVadnZxU3RoaV9MNGtrRTEwQWwtQVBtQWZIenZyQ2prNlkwVV91RG0zemhZSjI3eDBsZmpWWWQ2?oc=5",
-            "source": "Facebook",
-            "date": "2026-11-30T11:40:48+00:00"
-        },
-        {
-            "title": "KTAM ส่ง RMF ลงทุน Nasdaq-100 รับอานิสงส์ AI ขับเคลื่อนเศรษฐกิจโลก - วารสารการเงินธนาคาร",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vbzhHcjUzSVV2WHFDaFpuMVVVdnJhT2taNURzelRwSm5yT0xOMmdLU28zRVR5bG9uN2pDS01NTHhpVTRUUmlncU5OMTFfdmJzLXJqMQ?oc=5",
-            "source": "วารสารการเงินธนาคาร",
-            "date": "2026-11-30T11:37:13+00:00"
-        },
-        {
-            "title": "หุ้นไทย ปิดบวก 30.38 จุด ขานรับเกณฑ์ Uptick หนุน Sentiment-ตลาดเอเชียดีดขึ้นแม้ยังไร้ปัจจัยใหม่ - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DYVJ4SVVVd0F5ZklMXzlUMVFCMFFhR19RYVFRd3hOZ2ZsVUJmd2lWbG81Rk0zYkNZZ0ZhREhRUE51T1dxYlIzcEdsMW1UNUR0N3hBVWRB?oc=5",
-            "source": "LINE TODAY",
-            "date": "2026-11-30T10:39:03+00:00"
-        },
-        {
-            "title": "หุ้นไทยวันนี้ 30 พ.ย. ปิดพุ่ง 30.38 จุด วอลุ่มแน่นขานรับเกณฑ์ Uptick - The Bangkok Insight",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9URzNLRmFTTnZWMklPUFF2WU5zQzhxbWVYTzNRWm05Tmstd05mSmUweXBnbE1TRjBrZ1gxejdnRFF2V3kyVWdsZzVIR1VHVGd4OS1iUktLUzdzWnBwTHRrN0F4UU9ucVhlU3hsajRWLVhIMVo1SVE?oc=5",
-            "source": "The Bangkok Insight",
-            "date": "2026-11-30T10:29:42+00:00"
-        },
-        {
-            "title": "ภายใน 8 ปี ชาติเศรษฐกิจเกิดใหม่ จ่อ ‘แซงหน้า’ ชาติพัฒนาแล้ว - bangkokbiznews",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqZnZMeVZyMFlnckE1QnQ1VlZRWDlOOE9VN2NCc2dWb2lEdmFTLVdMcnBCRmE5bnVfRkU3SUt3U3BZaE5hR25kTjRFYjJYMG9hTEtMbmUxOGZSZ3Y0TUF3eFNMMk4?oc=5",
-            "source": "bangkokbiznews",
-            "date": "2026-11-30T03:30:00+00:00"
         }
     ]
 }
