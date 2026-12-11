@@ -1,19 +1,19 @@
 {
-    "last_updated": "2026-12-11T00:43:17.987130+07:00",
+    "last_updated": "2026-12-12T02:03:08.017368+07:00",
     "summary": {
-        "total_value_thb": 31033.297012771447,
-        "total_profit_thb": 2013.4093618114457,
-        "total_profit_percent": 6.938032931167603
+        "total_value_thb": 30927.162612351676,
+        "total_profit_thb": 1910.788020797383,
+        "total_profit_percent": 6.585205931803591
     },
     "assets": [
         {
             "symbol": "SCB",
             "shares": 100,
             "cost_per_unit_thb": 136.0,
-            "current_price_thb": 154.5,
-            "total_value_thb": 15450.0,
-            "profit_thb": 1850.0,
-            "profit_percent": 13.602941176470587
+            "current_price_thb": 153.5,
+            "total_value_thb": 15350.0,
+            "profit_thb": 1750.0,
+            "profit_percent": 12.867647058823529
         },
         {
             "symbol": "SIRI",
@@ -28,39 +28,209 @@
             "symbol": "OSP",
             "shares": 40,
             "cost_per_unit_thb": 15.23,
-            "current_price_thb": 21.450000762939453,
-            "total_value_thb": 858.0000305175781,
-            "profit_thb": 248.80003051757808,
-            "profit_percent": 40.840451496647745
+            "current_price_thb": 21.649999618530273,
+            "total_value_thb": 865.9999847412109,
+            "profit_thb": 256.7999847412109,
+            "profit_percent": 42.15364161871485
         },
         {
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.263785451098633,
-            "total_value_thb": 10007.271887158046,
-            "profit_thb": 7.272336198046105,
-            "profit_percent": 0.07272336524603104
+            "current_price_thb": 11.249670765154775,
+            "total_value_thb": 9994.731742421158,
+            "profit_thb": -5.267808538841564,
+            "profit_percent": -0.0526780877538725
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3743.0,
-            "cost_per_unit_thb": 136348.5,
-            "current_price_thb": 127262.0,
-            "total_value_thb": 1858.0252,
-            "profit_thb": -132.66290000000004,
-            "profit_percent": -6.6641730565426105
+            "current_price_usd": 3746.39990234375,
+            "cost_per_unit_thb": 136107.8794927597,
+            "current_price_thb": 127152.80754064955,
+            "total_value_thb": 1856.4309900934834,
+            "profit_thb": -130.74405050080827,
+            "profit_percent": -6.579392747490805
         }
     ],
     "ai_analysis": {
-        "market_analysis": "Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-3.8-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 43.891222543s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://aistudio.google.com/docs/rate-limits\"\n}\n, violations {\n  description: \"Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\"\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-3.8-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n  quota_value: 5\n}\n, retry_delay {\n  seconds: 43\n}\n]",
-        "recommendations": {},
-        "daily_picks": []
+        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยลบ:</b> ดัชนีตลาดหุ้นไทยเผชิญแรงกดดันจากการชะลอตัวของหุ้นกลุ่มเทคโนโลยี/AI ราคาน้ำมันดิบปรับตัวลดลง และค่าเงินดอลลาร์ที่แข็งค่าขึ้น</li><li><b>ปัจจัยลบระดับมหภาค:</b> ความกังวลต่อนโยบายดอกเบี้ยของธนาคารกลางสหรัฐฯ (Fed) ที่มีแนวโน้มคงดอกเบี้ยสูงยาวนานหรืออาจปรับขึ้นในระยะยาว ส่งผลกดดันต่อสินทรัพย์เสี่ยงทั่วโลก</li><li><b>ปัจจัยเฉพาะตัว:</b> เศรษฐกิจไทยยังคงมีลักษณะการฟื้นตัวแบบ K-Shape โดย SCB EIC คาดการณ์การเติบโตในปี 70 อยู่ที่ 2.4% ซึ่งสะท้อนการเติบโตที่ไม่ทั่วถึง</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยลบ:</b> การแข็งค่าของดอลลาร์สหรัฐและกระแสคาดการณ์ทิศทางดอกเบี้ยสหรัฐฯ ที่ยังคงตึงตัว กดดันให้ราคาทองคำปรับฐานลดลงอย่างมีนัยสำคัญ</li><li><b>ปัจจัยบวก/ความเสี่ยง:</b> ความไม่แน่นอนของเศรษฐกิจโลกและความเสี่ยงเชิงภูมิรัฐศาสตร์ยังคงเป็นปัจจัยหนุนความต้องการสินทรัพย์ปลอดภัยในระยะยาว</li></ul>",
+        "recommendations": {
+            "SCB": {
+                "action": "HOLD",
+                "reason": "กำไรสะสมยังแข็งแกร่งที่ 12.87% และหุ้นกลุ่มการเงินได้รับอานิสงส์จากสภาวะอัตราดอกเบี้ยที่ยังอยู่ในระดับสูง"
+            },
+            "SIRI": {
+                "action": "HOLD",
+                "reason": "ผลตอบแทนยังทรงตัวใกล้ทุน โดยมีปัจจัยหนุนจากอัตราผลตอบแทนเงินปันผลที่ช่วยจำกัดความเสี่ยงขาลง"
+            },
+            "OSP": {
+                "action": "SELL",
+                "reason": "ทำกำไรได้ถึง 42.15% ควรพิจารณาทยอยขายทำกำไรบางส่วนเพื่อลดความเสี่ยงจากภาวะตลาดผันผวน"
+            },
+            "K-US500XUH": {
+                "action": "HOLD",
+                "reason": "ผลการดำเนินงานทรงตัวใกล้ระดับต้นทุน แนะนำถือเพื่อกระจายความเสี่ยงในดัชนีสหรัฐฯ แม้มีแรงกดดันจากกลุ่มเทคในระยะสั้น"
+            },
+            "MTS-GOLD": {
+                "action": "HOLD",
+                "reason": "ราคาทองคำเผชิญแรงกดดันจากดอลลาร์แข็งค่าจนขาดทุน 6.58% แต่ควรถือเป็นสินทรัพย์กระจายความเสี่ยงและรอการฟื้นตัว"
+            }
+        },
+        "daily_picks": [
+            {
+                "symbol": "GULF",
+                "name": "กัลฟ์ เอ็นเนอร์จี ดีเวลลอปเมนท์",
+                "reason": "ผู้นำกลุ่มพลังงานและโครงสร้างพื้นฐานดิจิทัล ได้รับความเชื่อมั่นสูงสะท้อนจากความมั่งคั่งของกลุ่มผู้ถือหุ้นใหญ่ และมีรายได้สม่ำเสมอช่วยต้านทานความผันผวน",
+                "tag": "Defensive / Growth"
+            },
+            {
+                "symbol": "BDMS",
+                "name": "กรุงเทพดุสิตเวชการ",
+                "reason": "หุ้นกลุ่มการแพทย์ชั้นนำที่มีความทนทานต่อแรงกดดันเศรษฐกิจ K-Shape และปัจจัยมหภาคเชิงลบด้วยกระแสเงินสดที่มั่นคง",
+                "tag": "Defensive / Healthcare"
+            }
+        ]
     },
-    "global_watchlist": [],
+    "global_watchlist": [
+        {
+            "symbol": "MSFT",
+            "name": "Microsoft Corporation",
+            "exchange": "NASDAQ",
+            "reason": "กระแสเงินสดแข็งแกร่ง ผู้นำ AI องค์กรและคลาวด์ ทนทานต่อภาวะดอกเบี้ยสูง",
+            "category": "Tech"
+        },
+        {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NASDAQ",
+            "reason": "ผู้นำโครงสร้างพื้นฐาน AI โลก ความต้องการชิปดาต้าเซ็นเตอร์ยังขยายตัวต่อเนื่อง",
+            "category": "Semiconductor"
+        },
+        {
+            "symbol": "JPM",
+            "name": "JPMorgan Chase & Co.",
+            "exchange": "NYSE",
+            "reason": "งบดุลแกร่งและได้ประโยชน์โดยตรงจากภาวะดอกเบี้ยเฟดที่อยู่ในระดับสูงยาวนาน",
+            "category": "Financial"
+        },
+        {
+            "symbol": "LLY",
+            "name": "Eli Lilly and Company",
+            "exchange": "NYSE",
+            "reason": "ความต้องการยากลุ่ม GLP-1 เติบโตสูง ธุรกิจเชิงรับไม่ผันผวนตามเศรษฐกิจมหภาค",
+            "category": "Healthcare"
+        },
+        {
+            "symbol": "GOOGL",
+            "name": "Alphabet Inc.",
+            "exchange": "NASDAQ",
+            "reason": "มีเงินสดสุทธิมหาศาล มูลค่าพื้นฐานน่าสนใจ และเติบโตสม่ำเสมอจากคลาวด์และเสิร์ช",
+            "category": "Tech"
+        },
+        {
+            "symbol": "BRK.B",
+            "name": "Berkshire Hathaway Inc.",
+            "exchange": "NYSE",
+            "reason": "ถือครองเงินสดสูง ปลอดภัยในสภาวะตลาดผันผวน พร้อมเข้าซื้อสินทรัพย์มูลค่าดี",
+            "category": "Conglomerate"
+        },
+        {
+            "symbol": "ASML",
+            "name": "ASML Holding N.V.",
+            "exchange": "Euronext Amsterdam",
+            "reason": "ผู้ผูกขาดเทคโนโลยีเครื่องจักร EUV หัวใจหลักของการผลิตชิปขั้นสูงทั่วโลก",
+            "category": "Semiconductor"
+        },
+        {
+            "symbol": "NOVO-B",
+            "name": "Novo Nordisk A/S",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "ผู้นำตลาดยารักษาโรคอ้วนและเบาหวาน ยอดขายทั่วโลกเติบโตแข็งแกร่งต่อเนื่อง",
+            "category": "Healthcare"
+        },
+        {
+            "symbol": "TSM",
+            "name": "Taiwan Semiconductor Manufacturing Co.",
+            "exchange": "Taiwan Stock Exchange",
+            "reason": "โรงงานรับจ้างผลิตชิปอันดับ 1 ของโลก ได้แรงหนุนสำคัญจากดีมานด์ AI และ HPC",
+            "category": "Semiconductor"
+        },
+        {
+            "symbol": "8306",
+            "name": "Mitsubishi UFJ Financial Group",
+            "exchange": "Tokyo Stock Exchange",
+            "reason": "ได้รับประโยชน์จากแนวโน้มการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางญี่ปุ่น (BOJ)",
+            "category": "Financial"
+        },
+        {
+            "symbol": "0700",
+            "name": "Tencent Holdings Ltd.",
+            "exchange": "Hong Kong Stock Exchange",
+            "reason": "กระแสเงินสดมั่นคง มีแผนซื้อหุ้นคืนขนาดใหญ่ และมูลค่าการประเมินอยู่ในโซนถูก",
+            "category": "Tech"
+        },
+        {
+            "symbol": "HDFCBANK",
+            "name": "HDFC Bank Limited",
+            "exchange": "National Stock Exchange of India",
+            "reason": "ได้รับอานิสงส์จากการเติบโตของเศรษฐกิจอินเดียและการขยายตัวของสินเชื่อรายย่อย",
+            "category": "Financial"
+        },
+        {
+            "symbol": "GULF",
+            "name": "Gulf Energy Development PCL",
+            "exchange": "Stock Exchange of Thailand",
+            "reason": "กระแสเงินสดแน่นอนจากโรงไฟฟ้า ต่อยอดโครงสร้างพื้นฐานดิจิทัลและโทรคมนาคม",
+            "category": "Energy & Utilities"
+        },
+        {
+            "symbol": "BTC",
+            "name": "Bitcoin",
+            "exchange": "Crypto",
+            "reason": "สินทรัพย์ดิจิทัลที่มีอุปทานจำกัด มีแรงหนุนจากเงินลงทุนสถาบันผ่าน Spot ETF",
+            "category": "Crypto"
+        },
+        {
+            "symbol": "ETH",
+            "name": "Ethereum",
+            "exchange": "Crypto",
+            "reason": "แกนหลักของระบบนิเวศ Smart Contracts และ DeFi พร้อมผลตอบแทนจากการ Staking",
+            "category": "Crypto"
+        }
+    ],
     "news": [
+        {
+            "title": "หุ้นไทย ปิดลบ 19.41 จุด เผชิญแรงกดดัน AI ชะลอ-ราคาน้ำมันลด-ดอลลาร์แข็งค่า | การเงินธนาคาร - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qUXVDU1hGZ3diTXgtYlpuMnFUY3gyLTlfZHdibzM0a01BM2d3ZWdVM19oREF2SFFKbm5hZWFqd25hRWVhLW4yQndiYzhfM3ZnUVhHWWtn?oc=5",
+            "source": "LINE TODAY",
+            "date": "2026-12-11T11:16:05+00:00"
+        },
+        {
+            "title": "\"เศรษฐกิจโลก\" ถูกแขวนบน 5 ความเสี่ยง เมื่อดอกเบี้ยเฟดสูงและนานเกินไป - TNN Thailand",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05WDExLWpsLVd3UkN2Uk81WWpFQmxqZk1GRFV5Zk1aNDZtVWtFaUZPaURhQ3NGZjN2UVBjdnI5NWdwVTlKT3BhVzh3d1c0MzItTHQ5N3dhLTNaTkdWaDlzTWxEbw?oc=5",
+            "source": "TNN Thailand",
+            "date": "2026-12-11T07:14:22+00:00"
+        },
+        {
+            "title": "เปิดทำเนียบ 10 เศรษฐีหุ้นไทย 2569 “สารัชถ์” แชมป์ 8 ปีซ้อน รวยทุบสถิติ 2.58 แสนล้าน - ข่าวหุ้นธุรกิจออนไลน์",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6UWpwWUJoU2pYNi1VV3RGa2lUdkM2d3B6SzBERE9RdG9pSU03Q3RkZW00cS1FdmdoLXY2b2R1WjlZRUVBYzA4ZzJ5QnB2NUxGd25DbQ?oc=5",
+            "source": "ข่าวหุ้นธุรกิจออนไลน์",
+            "date": "2026-12-11T05:20:33+00:00"
+        },
+        {
+            "title": "หุ้นไทยผันผวน-ทองร่วง 1,650 บาท เฟดจ่อขึ้นดอกเบี้ยปี 70 กดดันสินทรัพย์เสี่ยง - Thai PBS",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84Wmpxdy1NZkUySTd0X05Da3NIa2FHNFo3X3c3OHBXYnBOYXZWbkszTEdRbTQxMll5MFJaQU40X1pEYUoweWhvQ3AtMGRYLVBxRGJSbWxqQ2o?oc=5",
+            "source": "Thai PBS",
+            "date": "2026-12-11T05:10:20+00:00"
+        },
+        {
+            "title": "เศรษฐกิจโลกเปลี่ยน ธุรกิจไทยต้องปรับเกม พลิกความท้าทายสู่โอกาสเติบโต - thansettakij",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzaURjRThEUmEzOE5hQmluR2VMSTVqVGZWVFhuSmtpQ0d0dzBEUVd1YmlGb1JORHdHYkkyUVNELTREN1dwVGhhaG1CUHVyaWxmWERsRk1NOHc2dw?oc=5",
+            "source": "thansettakij",
+            "date": "2026-12-11T04:55:00+00:00"
+        },
         {
             "title": "หุ้นไทยภาคเช้า ปิดลบ 10.85 จุด ตามภูมิภาคกลุ่มเทคยังกดดัน รอดูเฟดส่งสัญญาณ Dot Plot | การเงินธนาคาร - LINE TODAY",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83b2NQaWRIX3RxaTZHejhwSE9RX1d4eWRkbTEwbXRWSnRfbktaYzU0TE8tcGZHcy0zT1dQOEt3emJCQ3lOak0xMUhYemxIellteU44N0Z3?oc=5",
@@ -150,36 +320,6 @@
             "url": "https://www.kaohoon.com/news/887480",
             "source": "ข่าวหุ้นธุรกิจออนไลน์",
             "date": "2026-12-07T12:16:00+00:00"
-        },
-        {
-            "title": "จับตาโมเดล'หุ้นสหรัฐ'เทรด23ชม. 3 บิ๊กตลาดทุนไทย ประสานเสียงไร้ ...",
-            "url": "https://www.bangkokbiznews.com/finance/stock/1263814",
-            "source": "กรุงเทพธุรกิจ",
-            "date": "2026-12-07T06:56:00+00:00"
-        },
-        {
-            "title": "เปิด 6 หุ้นไทยเชื่อมโยงธุรกิจ MRO ชิงโอกาสเติบโตอุตสาหกรรมซ่อมเครื่องบิน - bangkokbiznews",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CM0tOZnVNRDhFUlBUMzBvMW84bXZ2VXlYTklMLWN4ajFrNUtPQ1JFbEhFUER6blNkUzZid2NuZ1hpVXVCeG9QN3R6VEFxazJHRXlEN1BCOEhCTUhOcnBsZDVR?oc=5",
-            "source": "bangkokbiznews",
-            "date": "2026-12-07T01:30:00+00:00"
-        },
-        {
-            "title": "ตลาดหุ้นสหรัฐขยายเวลาเทรด จับตาแรงกระเพื่อมตลาดเอเชีย",
-            "url": "https://www.dailynews.co.th/news/6420592/",
-            "source": "เดลินิวส์",
-            "date": "2026-12-07T01:26:00+00:00"
-        },
-        {
-            "title": "หุ้นไทย พ.ย. 69 ร่วง 3.2% ต่างชาติขาย 9 พันล้าน แต่เทรดคึกคักพุ่ง 96%",
-            "url": "https://www.msn.com/th-th/news/other/หุ้นไทย-พย-69-ร่วง-32-ต่างชาติขาย-9-พันล้าน-แต่เทรดคึกคักพุ่ง-96/ar-AA2iQVVV",
-            "source": "ประชาชาติธุรกิจ",
-            "date": "2026-12-04T11:06:51+00:00"
-        },
-        {
-            "title": "ยุค AI ครองโลก หุ้นไทยจะโตจากอะไร ตลาดหลักทรัพย์ชวน",
-            "url": "https://th.headtopics.com/news/361836403588326163134-90445284",
-            "source": "th.headtopics.com",
-            "date": "2026-12-04T03:15:00+00:00"
         }
     ]
 }
