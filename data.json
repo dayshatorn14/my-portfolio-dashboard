@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-16T21:10:26.662611+07:00",
+    "last_updated": "2026-12-17T16:21:08.614695+07:00",
     "summary": {
-        "total_value_thb": 30270.339889480496,
-        "total_profit_thb": 1253.3796763506543,
-        "total_profit_percent": 4.319472705426651
+        "total_value_thb": 30422.878175040893,
+        "total_profit_thb": 1399.477464675183,
+        "total_profit_percent": 4.821893473618202
     },
     "assets": [
         {
@@ -28,67 +28,67 @@
             "symbol": "OSP",
             "shares": 40,
             "cost_per_unit_thb": 15.23,
-            "current_price_thb": 21.25,
-            "total_value_thb": 850.0,
-            "profit_thb": 240.79999999999995,
-            "profit_percent": 39.527248850952056
+            "current_price_thb": 21.0,
+            "total_value_thb": 840.0,
+            "profit_thb": 230.79999999999995,
+            "profit_percent": 37.88575180564674
         },
         {
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 10.881269520948813,
-            "total_value_thb": 9667.4269095706,
-            "profit_thb": -332.572641389399,
-            "profit_percent": -3.3257265632324158
+            "current_price_thb": 11.035999591424499,
+            "total_value_thb": 9804.896314602485,
+            "profit_thb": -195.1032363575141,
+            "profit_percent": -1.9510324511843025
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3657.5,
-            "cost_per_unit_thb": 136147.99055957794,
-            "current_price_thb": 124172.12779045105,
-            "total_value_thb": 1812.9130657405854,
-            "profit_thb": -174.8475964292527,
-            "profit_percent": -8.796209712611436
+            "current_price_usd": 3696.10009765625,
+            "cost_per_unit_thb": 136589.1205072403,
+            "current_price_thb": 125889.17440199293,
+            "total_value_thb": 1837.9819462690969,
+            "profit_thb": -156.21921313661142,
+            "profit_percent": -7.83367376955925
         }
     ],
     "ai_analysis": {
-        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> โบรกเกอร์มองเป้า SET ระยะกลาง-ยาวแตะ 1,600 จุด จากการ Re-rating โดยมีหุ้นกว่า 63% ซื้อขายต่ำกว่ามูลค่าทางบัญชี (P/BV < 1) พร้อมแรงหนุนจากต้นทุนพลังงานที่ลดลง หนุนกลุ่มขนส่งและท่องเที่ยวโตเด่น</li><li><b>ปัจจัยลบ/ความผันผวน:</b> ตลาดหุ้นโลกเผชิญแรงขายทำกำไรในกลุ่ม Tech-AI และความกังวลเศรษฐกิจเปราะบาง ส่งผลให้เม็ดเงินไหลเข้าหาหุ้นกลุ่ม Defensive และปันผลสูง</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยบวก:</b> ความเสี่ยงด้านภูมิรัฐศาสตร์ หนี้สาธารณะโลก และความผันผวนของตลาดการเงิน ยังเป็นแรงหนุนให้ทองคำเป็นสินทรัพย์กระจายความเสี่ยงหลัก โดยคาดว่าจะมีแรงซื้อฟื้นตัวกลับเข้ามา</li><li><b>ปัจจัยลบ:</b> การปรับฐานระยะสั้นของราคาทองคำโลกส่งผลกระทบต่อจิตวิทยาการลงทุนและการฟื้นตัวของพอร์ต</li></ul>",
+        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยกดดัน:</b> ตลาดหุ้นไทยเผชิญแรงขายจากนักลงทุนต่างชาติและกระแสเงินทุนไหลออกต่อเนื่อง รวมถึงความกังวลเศรษฐกิจโตช้าและแรงขายทำกำไรในหุ้นกลุ่มเทคโนโลยี-AI โลก</li><li><b>ปัจจัยหนุน:</b> ราคาน้ำมันดิบที่ปรับตัวลงส่งผลบวกอย่างมากต่อกลุ่มขนส่งและการบิน ขณะที่ Valuation ของ SET มีหุ้นกว่า 63% ที่ราคาต่ำกว่ามูลค่าทางบัญชี (P/BV &lt; 1) เอื้อต่อกลยุทธ์ Selective Buy ในหุ้น Defensive และหุ้นปันผลสูง</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>แนวโน้มระยะสั้นและยาว:</b> ราคาทองคำเผชิญแรงกดดันจากการแข็งค่าของดอลลาร์ในระยะสั้น แต่ยังมีแนวโน้มฟื้นตัวในฐานะสินทรัพย์ปลอดภัยท่ามกลางความไม่แน่นอนทางภูมิรัฐศาสตร์และความผันผวนของตลาดทุนโลก</li></ul>",
         "recommendations": {
             "SCB": {
                 "action": "HOLD",
-                "reason": "กำไรเติบโตดีที่ 11% และเป็นหุ้น Value ปันผลสูงที่ปลอดภัยท่ามกลางการ Re-rating ของตลาดหุ้นไทย"
+                "reason": "กำไรสะสมอยู่ในเกณฑ์ดีที่ 11% และให้ผลตอบแทนปันผลสูง จึงควรถือครองเพื่อรับปันผลและลดความผันผวนของพอร์ต"
             },
             "SIRI": {
                 "action": "HOLD",
-                "reason": "ราคาเสมอตัว ถือเพื่อรอรับเงินปันผลระดับสูงแม้ภาพรวมอสังหาฯ จะเผชิญแรงกดดันเชิงโครงสร้างประชากร"
+                "reason": "ราคาปัจจุบันใกล้เคียงต้นทุน แนะนำถือรอรับเงินปันผลและแรงหนุนจากมาตรการกระตุ้นเศรษฐกิจอสังหาริมทรัพย์"
             },
             "OSP": {
                 "action": "SELL",
-                "reason": "พอร์ตกำไรเกือบ 40% แนะนำขายทำกำไรบางส่วน (Lock-in profit) เพื่อลดความเสี่ยงและถือเงินสดรอจังหวะ"
+                "reason": "ทำกำไรได้สูงถึง 37.89% แนะนำขายทำกำไร (Take Profit) บางส่วนเพื่อล็อกผลตอบแทนและเพิ่มสภาพคล่องในพอร์ต"
             },
             "K-US500XUH": {
-                "action": "BUY",
-                "reason": "จังหวะดัชนีย่อตัวจากแรงขายกลุ่ม AI ถือเป็นโอกาสทยอยสะสมถัวเฉลี่ยต้นทุนรับแนวโน้มการเติบโตระยะยาว"
+                "action": "HOLD",
+                "reason": "แม้มีผลขาดทุนเล็กน้อยจากแรงขายกลุ่ม AI ระยะสั้น แต่พื้นฐานระยะยาวยังแข็งแกร่งตามการเติบโตของเศรษฐกิจสหรัฐฯ"
             },
             "MTS-GOLD": {
-                "action": "HOLD",
-                "reason": "แม้มีผลขาดทุนระยะสั้น แต่ควรถือต่อเพื่อทำหน้าที่ Hedge ความเสี่ยงเศรษฐกิจโลกที่ยังเปราะบาง"
+                "action": "BUY",
+                "reason": "ราคาย่อตัวลึกจนขาดทุนราว 7.8% เป็นจังหวะเข้าทยอยสะสมถัวเฉลี่ยต้นทุนเพื่อรอรอบทองคำฟื้นตัว"
             }
         },
         "daily_picks": [
             {
                 "symbol": "AAV",
                 "name": "บมจ. เอเชีย เอวิเอชั่น",
-                "reason": "รับอานิสงส์เต็มที่จากราคาน้ำมันโลกที่ปรับตัวลดลง หนุนกำไรกลุ่มขนส่งและท่องเที่ยวฟื้นตัวเด่น",
+                "reason": "ได้รับอานิสงส์โดยตรงจากทิศทางราคาน้ำมันดิบโลกที่ปรับตัวลดลงช่วยลดต้นทุนเชื้อเพลิงอย่างมีนัยสำคัญ",
                 "tag": "Turnaround"
             },
             {
                 "symbol": "BDMS",
                 "name": "บมจ. กรุงเทพดุสิตเวชการ",
-                "reason": "หุ้น Defensive คุณภาพสูง ทนทานต่อความผันผวนของตลาดโลก และตอบโจทย์เทรนด์สังคมสูงวัย",
+                "reason": "หุ้นกลุ่ม Defensive คุณภาพสูง มีกระแสเงินสดมั่นคง เหมาะสำหรับถือหลบภัยความผันผวนของฟันด์โฟลว์ตลาด",
                 "tag": "Defensive"
             }
         ]
@@ -98,109 +98,127 @@
             "symbol": "NVDA",
             "name": "NVIDIA Corporation",
             "exchange": "NASDAQ",
-            "reason": "ผู้นำเทคโนโลยีชิป AI โครงสร้างพื้นฐานสำคัญที่ขับเคลื่อนเศรษฐกิจโลกและศูนย์ข้อมูล",
-            "category": "Tech"
+            "reason": "ผู้นำผูกขาดชิปประมวลผล AI และ Data Center ที่ยังเติบโตตามเมกะเทรนด์โครงสร้างพื้นฐาน AI โลก",
+            "category": "Semiconductor / AI"
         },
         {
             "symbol": "MSFT",
             "name": "Microsoft Corporation",
             "exchange": "NASDAQ",
-            "reason": "ความแข็งแกร่งในระบบคลาวด์ Azure และการผนวก AI เข้ากับซอฟต์แวร์ระดับองค์กร",
-            "category": "Tech"
+            "reason": "มีระบบนิเวศคลาวด์ Azure ที่แข็งแกร่ง และการนำ AI มาต่อยอดสร้างรายได้จากลูกค้าองค์กรอย่างต่อเนื่อง",
+            "category": "Cloud / Software"
         },
         {
             "symbol": "TSM",
             "name": "Taiwan Semiconductor Manufacturing Co.",
             "exchange": "NYSE",
-            "reason": "ผู้ผลิตชิปขั้นสูงเบอร์ 1 ของโลก รองรับดีมานด์ AI และชิปประมวลผลทั่วโลก",
-            "category": "Semiconductors"
-        },
-        {
-            "symbol": "ASML",
-            "name": "ASML Holding N.V.",
-            "exchange": "Euronext Amsterdam",
-            "reason": "ผูกขาดเทคโนโลยีเครื่องผลิตชิป EUV ในยุโรป มีความสำคัญเชิงยุทธศาสตร์ระดับโลก",
-            "category": "Semiconductors"
+            "reason": "โรงงานรับจ้างผลิตชิประดับสูงที่ครองส่วนแบ่งตลาดสูงสุดของโลก และเป็นหัวใจสำคัญของห่วงโซ่อุปทานเทคโนโลยี",
+            "category": "Semiconductor"
         },
         {
             "symbol": "AMZN",
             "name": "Amazon.com, Inc.",
             "exchange": "NASDAQ",
-            "reason": "ธุรกิจคลาวด์ AWS เติบโตแข็งแกร่ง ควบคู่การเพิ่มประสิทธิภาพด้านโลจิสติกส์และการค้าปลีก",
-            "category": "Tech"
+            "reason": "การเติบโตแข็งแกร่งของ AWS ควบคู่กับประสิทธิภาพการทำกำไรที่ดีขึ้นจากธุรกิจอีคอมเมิร์ซและการโฆษณา",
+            "category": "E-Commerce / Cloud"
         },
         {
-            "symbol": "LLY",
-            "name": "Eli Lilly and Company",
-            "exchange": "NYSE",
-            "reason": "หุ้นกลุ่ม Defensive ที่เติบโตสูงจากยาลดน้ำหนักและโรคเบาหวาน (GLP-1)",
-            "category": "Healthcare"
+            "symbol": "ASML",
+            "name": "ASML Holding N.V.",
+            "exchange": "Euronext Amsterdam",
+            "reason": "ผู้ผูกขาดเครื่องจักรพิมพ์ลายหินทางแสง EUV รายเดียวในโลก จำเป็นต่อการผลิตชิปรุ่นล้ำสมัย",
+            "category": "Semiconductor Equipment"
         },
         {
             "symbol": "NVO",
             "name": "Novo Nordisk A/S",
-            "exchange": "CPSE",
-            "reason": "ผู้นำด้านการดูแลสุขภาพจากยุโรป ความต้องการยาลดน้ำหนักทั่วโลกยังขยายตัวต่อเนื่อง",
+            "exchange": "NYSE",
+            "reason": "ผู้นำตลาดยารักษาโรคเบาหวานและยาลดน้ำหนักกลุ่ม GLP-1 ที่มีความต้องการสูงทั่วโลก มีลักษณะเป็นหุ้นเชิงรับ",
             "category": "Healthcare"
         },
         {
-            "symbol": "WMT",
-            "name": "Walmart Inc.",
+            "symbol": "BRK.B",
+            "name": "Berkshire Hathaway Inc.",
             "exchange": "NYSE",
-            "reason": "หุ้นปลอดภัย (Defensive) ที่รับมือภาวะเศรษฐกิจผันผวนและเงินเฟ้อได้ดีเยี่ยม",
-            "category": "Consumer Defensive"
+            "reason": "หุ้นปลอดภัยที่มีกระแสเงินสดและเงินสดสำรองมหาศาล เหมาะเป็นเกราะป้องกันความผันผวนของตลาดโลก",
+            "category": "Conglomerate / Defensive"
         },
         {
-            "symbol": "0700.HK",
-            "name": "Tencent Holdings Ltd.",
+            "symbol": "GOOGL",
+            "name": "Alphabet Inc.",
+            "exchange": "NASDAQ",
+            "reason": "การฟื้นตัวของรายได้โฆษณาดิจิทัล ศักยภาพด้าน AI Foundation Model และ Valuation ที่ยังสมเหตุสมผล",
+            "category": "Digital Advertising / AI"
+        },
+        {
+            "symbol": "MC",
+            "name": "LVMH Moët Hennessy Louis Vuitton",
+            "exchange": "Euronext Paris",
+            "reason": "แบรนด์หรูระดับโลกที่มีอำนาจกำหนดราคาสูง ทนทานต่อแรงกดดันเงินเฟ้อและการเติบโตทางเศรษฐกิจที่ชะลอตัว",
+            "category": "Consumer Luxury"
+        },
+        {
+            "symbol": "0700",
+            "name": "Tencent Holdings Limited",
             "exchange": "HKEX",
-            "reason": "บิ๊กเทคเอเชียที่มี Valuation น่าสนใจ กระแสเงินสดมั่นคงและเริ่มกลับมาเติบโต",
+            "reason": "ยักษ์ใหญ่เทคโนโลยีจีนที่มีการฟื้นตัวของกระแสเงินสด มูลค่าหุ้นถูก และการซื้อหุ้นคืนอย่างต่อเนื่อง",
             "category": "Asia Tech"
         },
         {
-            "symbol": "DAL",
-            "name": "Delta Air Lines, Inc.",
-            "exchange": "NYSE",
-            "reason": "ได้รับอานิสงส์เชิงบวกโดยตรงจากทิศทางราคาน้ำมันโลกที่ปรับตัวลดลง",
-            "category": "Transport"
+            "symbol": "7203",
+            "name": "Toyota Motor Corporation",
+            "exchange": "Tokyo Stock Exchange",
+            "reason": "ผู้นำยานยนต์ไฮบริดที่ตอบโจทย์ช่วงเปลี่ยนผ่านเทคโนโลยี ทำกำไรได้สูงท่ามกลางการชะลอตัวของกระแส EV แท้",
+            "category": "Automotive"
         },
         {
             "symbol": "AOT",
             "name": "Airports of Thailand PCL",
             "exchange": "SET",
-            "reason": "หุ้นสนามบินผูกขาดของไทย รับผลบวกจากต้นทุนน้ำมันลดลงและการฟื้นตัวของท่องเที่ยว",
-            "category": "Transport"
+            "reason": "หุ้นขนส่ง-ท่องเที่ยวไทยที่ได้ประโยชน์จากราคาน้ำมันดิ่ง และการฟื้นตัวของจำนวนผู้โดยสารระหว่างประเทศ",
+            "category": "Transportation / Thai Defensive"
         },
         {
-            "symbol": "DELTA",
-            "name": "Delta Electronics (Thailand) PCL",
+            "symbol": "BDMS",
+            "name": "Bangkok Dusit Medical Services PCL",
             "exchange": "SET",
-            "reason": "ผู้ผลิตชิ้นส่วนเพาเวอร์ซัพพลายสำหรับ Data Center และ AI ระดับโลก",
-            "category": "Tech"
-        },
-        {
-            "symbol": "NESN",
-            "name": "Nestlé S.A.",
-            "exchange": "SIX Swiss Exchange",
-            "reason": "หุ้นสินค้าอุปโภคบริโภคระดับโลก มีการจ่ายปันผลสม่ำเสมอและผันผวนต่ำ",
-            "category": "Consumer Defensive"
+            "reason": "หุ้น Defensive พื้นฐานแกร่ง รายได้มั่นคงจากผู้ป่วยทั้งในและต่างประเทศ ทนทานต่อภาวะเงินทุนไหลออก",
+            "category": "Healthcare / Thai Defensive"
         },
         {
             "symbol": "BTC",
             "name": "Bitcoin",
             "exchange": "Crypto",
-            "reason": "สินทรัพย์ดิจิทัลหลักที่เป็น Store of Value รองรับการยอมรับจากสถาบันการเงินและกองทุน ETF",
-            "category": "Crypto"
+            "reason": "ทองคำดิจิทัลที่ได้รับการยอมรับจากนักลงทุนสถาบันผ่าน Spot ETF และเป็นสินทรัพย์ป้องกันความเสี่ยงจากเงินเฟ้อ",
+            "category": "Cryptocurrency"
         },
         {
             "symbol": "ETH",
             "name": "Ethereum",
             "exchange": "Crypto",
-            "reason": "แพลตฟอร์ม Smart Contract ชั้นนำของโลกที่รองรับระบบการเงินแบบไร้ศูนย์กลางและ Web3",
-            "category": "Crypto"
+            "reason": "ผู้นำโครงสร้างพื้นฐาน Smart Contract และ DeFi ที่มีอัตราผลตอบแทนจากการ Staking และเม็ดเงิน ETF รองรับ",
+            "category": "Cryptocurrency"
         }
     ],
     "news": [
+        {
+            "title": "บลูมเบิร์กชี้ หุ้นไทยเจอแนวโน้มเงินทุนไหลออกติดต่อกันเป็นปี ...",
+            "url": "https://www.msn.com/th-th/money/general/บลูมเบิร์กชี้-หุ้นไทยเจอแนวโน้มเงินทุนไหลออกติดต่อกันเป็นปีที่สี่/ar-AA2jJx7N",
+            "source": "ประชาชาติธุรกิจ",
+            "date": "2026-12-17T04:55:07+00:00"
+        },
+        {
+            "title": "เศรษฐกิจโตช้า-ดอกเบี้ยขาขึ้น กดดันตลาดหุ้น APS แนะ Selective Buy 3 กลุ่มเด่น",
+            "url": "https://mgronline.com/stockmarket/detail/9690000118718",
+            "source": "ผู้จัดการออนไลน์",
+            "date": "2026-12-16T22:02:00+00:00"
+        },
+        {
+            "title": "สหกรณ์ออมทรัพย์ไทย รวยแค่ไหน? เปิดขุมทรัพย์ 3.56 ล้านล้านบาท กับ ...",
+            "url": "https://www.thairath.co.th/money/economics/thai_economics/2978744",
+            "source": "ไทยรัฐ",
+            "date": "2026-12-16T20:41:00+00:00"
+        },
         {
             "title": "เปิดเกมชิงนักลงทุน Gen ใหม่! ตลท. ดันอายุ 18 ปีเปิดบัญชีลงทุน ปั้น ...",
             "url": "https://th.headtopics.com/news/364836113636360116442-90779160",
@@ -302,24 +320,6 @@
             "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzaURjRThEUmEzOE5hQmluR2VMSTVqVGZWVFhuSmtpQ0d0dzBEUVd1YmlGb1JORHdHYkkyUVNELTREN1dwVGhhaG1CUHVyaWxmWERsRk1NOHc2dw?oc=5",
             "source": "thansettakij",
             "date": "2026-12-11T04:55:00+00:00"
-        },
-        {
-            "title": "หุ้นไทยภาคเช้า ปิดลบ 10.85 จุด ตามภูมิภาคกลุ่มเทคยังกดดัน รอดูเฟดส่งสัญญาณ Dot Plot | การเงินธนาคาร - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83b2NQaWRIX3RxaTZHejhwSE9RX1d4eWRkbTEwbXRWSnRfbktaYzU0TE8tcGZHcy0zT1dQOEt3emJCQ3lOak0xMUhYemxIellteU44N0Z3?oc=5",
-            "source": "LINE TODAY",
-            "date": "2026-12-10T11:05:50+00:00"
-        },
-        {
-            "title": "THE INVESTMENT CODE 2027 ถอดรหัสเศรษฐกิจโลก-ไทย เปิดเกมลงทุนแห่งอนาคต - TrueID",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00VkxSMnVzTHNWanU5em80d2NfeE42UEc5cV9WX3dUS0FNTGZ1RHFLSk82Mm5PdWVnZVlrYUI4N3RKQmU4TEZ0YldqenV3bWxubW1NT0Zn?oc=5",
-            "source": "TrueID",
-            "date": "2026-12-10T09:55:00+00:00"
-        },
-        {
-            "title": "นักวิชาการ มอง เฟดเริ่มวงจรดอกเบี้ยขาขึ้น จับตาปีหน้าคาดเพิ่มอีก 0.5% เชื่อเศรษฐกิจโลกยังแกร่ง - มติชนออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lVDRiSWJ1cUF6b0JNZVY0ZDJQVEMzbGs4LWRiUEd5NTJLVjRRdWdUeTVjbmdpRlVMUFVqY0lubmoyaWZxazg2VnFVaGxOWHRyM0IySVVOQ3FmT28?oc=5",
-            "source": "มติชนออนไลน์",
-            "date": "2026-12-10T09:11:57+00:00"
         }
     ]
 }
