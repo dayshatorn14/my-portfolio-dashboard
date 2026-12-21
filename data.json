@@ -1,19 +1,19 @@
 {
-    "last_updated": "2026-12-18T16:12:35.358295+07:00",
+    "last_updated": "2026-12-21T17:08:41.240926+07:00",
     "summary": {
-        "total_value_thb": 30824.97479539316,
-        "total_profit_thb": 1796.30460759348,
-        "total_profit_percent": 6.188036158640296
+        "total_value_thb": 31033.04806675579,
+        "total_profit_thb": 2002.6214609278504,
+        "total_profit_percent": 6.898353538235014
     },
     "assets": [
         {
             "symbol": "SCB",
             "shares": 100,
             "cost_per_unit_thb": 136.0,
-            "current_price_thb": 151.5,
-            "total_value_thb": 15150.0,
-            "profit_thb": 1550.0,
-            "profit_percent": 11.397058823529411
+            "current_price_thb": 152.0,
+            "total_value_thb": 15200.0,
+            "profit_thb": 1600.0,
+            "profit_percent": 11.76470588235294
         },
         {
             "symbol": "SIRI",
@@ -28,179 +28,109 @@
             "symbol": "OSP",
             "shares": 40,
             "cost_per_unit_thb": 15.23,
-            "current_price_thb": 20.649999618530273,
-            "total_value_thb": 825.9999847412109,
-            "profit_thb": 216.7999847412109,
-            "profit_percent": 35.58765343749358
+            "current_price_thb": 20.799999237060547,
+            "total_value_thb": 831.9999694824219,
+            "profit_thb": 222.79996948242183,
+            "profit_percent": 36.57254915995105
         },
         {
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.427549564786567,
-            "total_value_thb": 10152.767557166106,
-            "profit_thb": 152.7680062061063,
-            "profit_percent": 1.5276801306600116
+            "current_price_thb": 11.60566400794903,
+            "total_value_thb": 10311.01272860469,
+            "profit_thb": 311.0131776446906,
+            "profit_percent": 3.1101319161042698
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3682.800048828125,
-            "cost_per_unit_thb": 136950.04361915588,
-            "current_price_thb": 125767.62728698738,
-            "total_value_thb": 1836.2073583900158,
-            "profit_thb": -163.26327844966022,
-            "profit_percent": -8.16532513364192
+            "current_price_usd": 3667.199951171875,
+            "cost_per_unit_thb": 137070.34622383118,
+            "current_price_thb": 125344.8954501953,
+            "total_value_thb": 1830.0354735728513,
+            "profit_thb": -171.191581295084,
+            "profit_percent": -8.554330748160972
         }
     ],
     "ai_analysis": {
-        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยลบ:</b> ความเสี่ยงจากแรงกดดันด้านนโยบายการค้าของสหรัฐฯ ประกอบกับแนวโน้มกระแสเงินทุนต่างชาติ (Fund Flow) ไหลออกต่อเนื่อง และภาวะเศรษฐกิจไทยที่ฟื้นตัวแบบ K-Shape ท่ามกลางอัตราดอกเบี้ยที่ยังอยู่ในระดับสูง</li><li><b>ปัจจัยบวก/โอกาส:</b> หุ้นไทยกว่า 63% มีมูลค่าต่ำกว่าราคาตามบัญชี (P/BV &lt; 1) และราคาน้ำมันดิบที่ปรับตัวลงเป็นแรงส่งเชิงบวกต่อกลุ่มขนส่งและการท่องเที่ยว หนุนกลยุทธ์ Selective Buy ในกลุ่ม Defensive และหุ้นคุณค่า</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยลบ:</b> ค่าเงินดอลลาร์ที่ทรงตัวแข็งค่าและอัตราผลตอบแทนพันธบัตรที่ยังกดดัน ทำให้ราคาทองคำระยะสั้นเผชิญแรงขายทำกำไรและปรับฐาน</li><li><b>ปัจจัยบวก:</b> ความต้องการถือครองสินทรัพย์ปลอดภัยเพื่อป้องกันความเสี่ยงจากความผันผวนทางภูมิรัฐศาสตร์ และการจัดพอร์ตแบบ Multi-Asset เพื่อรับมือความไม่แน่นอนทางเศรษฐกิจโลก</li></ul>",
+        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> เม็ดเงินจากกองทุนลดหย่อนภาษีช่วงปลายปี (TESG/RMF) ทยอยไหลเข้าหนุนหุ้นใหญ่ และบรรยากาศการลงทุนในตลาดหุ้นโลกเปิดสัปดาห์สดใส</li><li><b>ปัจจัยลบ/เฝ้าระวัง:</b> ปริมาณการซื้อขายเริ่มเบาบางก่อนช่วงหยุดยาวเทศกาลปีใหม่ ประกอบกับแรงกดดันจากคำเตือนของวอลล์สตรีทเรื่องทิศทางเงินทุนต่างชาติไหลออก และการฟื้นตัวทางเศรษฐกิจแบบ K-Shape</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยกดดัน:</b> แรงขายทำกำไรปลายปีและความผันผวนของค่าเงินดอลลาร์สหรัฐ กดดันให้ราคาทองคำยังอยู่ในช่วงพักฐานระยะสั้น</li><li><b>ปัจจัยหนุน:</b> ความเสี่ยงด้านภูมิรัฐศาสตร์และวิกฤตเศรษฐกิจโลกที่ยังเปราะบาง ยังคงเป็นแรงหนุนสินทรัพย์ปลอดภัยในระยะยาว</li></ul>",
         "recommendations": {
             "SCB": {
                 "action": "HOLD",
-                "reason": "มีกำไร 11.40% และได้รับประโยชน์จากกระแสการจัดพอร์ต Multi-Asset พร้อมอัตราปันผลที่มั่นคง จึงควรถือครองเพื่อรับผลตอบแทนระยะยาว"
+                "reason": "ถือรับเงินปันผลต่อเนื่องและรับอานิสงส์เม็ดเงินกองทุนลดหย่อนภาษีหนุนหุ้นใหญ่ แม้มีกำไรแล้วกว่า 11.76%"
             },
             "SIRI": {
                 "action": "HOLD",
-                "reason": "กำไร 1.42% ราคาอยู่ในโซนทรงตัว แนะนำถือครองเพื่อรอรับเงินปันผลสูง แม้ภาพรวมกลุ่มอสังหาฯ จะยังเผชิญแรงกดดันจากกำลังซื้อชะลอตัว"
+                "reason": "ราคาแกว่งตัวใกล้เคียงต้นทุน แนะนำถือรอการฟื้นตัวของกำลังซื้ออสังหาริมทรัพย์และรอรับเงินปันผลระดับสูง"
             },
             "OSP": {
                 "action": "SELL",
-                "reason": "กำไรโดดเด่นถึง 35.59% แนะนำทยอยขายทำกำไรเพื่อล็อกผลตอบแทน ท่ามกลางภาวะการบริโภคในประเทศที่ยังเปราะบางจากเศรษฐกิจฟื้นตัวช้า"
+                "reason": "แนะนำทยอยขายทำกำไรบางส่วน (Take Profit) หลังราคาปรับขึ้นโดดเด่นทำกำไรทะลุ 36.57% เพื่อลดความเสี่ยงก่อนวันหยุดยาว"
             },
             "K-US500XUH": {
                 "action": "HOLD",
-                "reason": "มีกำไร 1.53% และเป็นเสาหลักในการกระจายความเสี่ยงระดับโลกตามธีม Multi-Asset เพื่อลดผลกระทบจากความผันผวนของตลาดหุ้นไทย"
+                "reason": "ถือครองตามแนวโน้มตลาดหุ้นสหรัฐฯ ที่ยังแข็งแกร่งและได้ประโยชน์จากการกระจายความเสี่ยงนอกตลาดหุ้นไทย"
             },
             "MTS-GOLD": {
                 "action": "BUY",
-                "reason": "ผลการดำเนินงานติดลบ 8.17% แต่เป็นจังหวะทยอยสะสมเพิ่มเพื่อเฉลี่ยต้นทุนและใช้เป็นสินทรัพย์ปลอดภัยป้องกันความเสี่ยงของพอร์ตโดยรวม"
+                "reason": "ทยอยสะสมเพิ่มเพื่อถัวเฉลี่ยต้นทุน หลังราคาปรับฐานลงมาลึก และใช้เป็นสินทรัพย์กระจายความเสี่ยงจากวิกฤตเศรษฐกิจโลก"
             }
         },
         "daily_picks": [
             {
-                "symbol": "AOT",
-                "name": "บริษัท ท่าอากาศยานไทย จำกัด (มหาชน)",
-                "reason": "รับอานิสงส์โดยตรงจากราคาน้ำมันตลาดโลกที่ปรับตัวลดลงและการท่องเที่ยวฟื้นตัว สอดคล้องกับข่าวกลุ่มขนส่งที่คาดการณ์กำไรโตเด่น",
-                "tag": "Growth"
+                "symbol": "GULF",
+                "name": "บมจ. กัลฟ์ เอ็นเนอร์จี ดีเวลลอปเมนท์",
+                "reason": "หุ้นใหญ่เป้าหมายเม็ดเงินภาษี TESG พร้อมรับแรงหนุนนโยบายส่งเสริมพลังงานโซลาร์ภาคประชาชน",
+                "tag": "Energy / ESG"
             },
             {
-                "symbol": "BDMS",
-                "name": "บริษัท กรุงเทพดุสิตเวชการ จำกัด(มหาชน)",
-                "reason": "หุ้นกลุ่มโรงพยาบาลที่มีกระแสเงินสดแข็งแกร่ง เหมาะเป็นหลุมหลบภัย (Defensive Stock) รับมือความผันผวนของตลาดและเศรษฐกิจ K-Shape",
-                "tag": "Defensive"
+                "symbol": "ADVANC",
+                "name": "บมจ. แอดวานซ์ อินโฟร์ เซอร์วิส",
+                "reason": "หุ้น Defensive ผันผวนต่ำ กระแสเงินสดมั่นคง เหมาะแก่กลยุทธ์ Selective Buy ท่ามกลางเศรษฐกิจที่ฟื้นตัวช้า",
+                "tag": "Defensive / Dividend"
             }
         ]
     },
-    "global_watchlist": [
-        {
-            "symbol": "NVDA",
-            "name": "NVIDIA Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำผูกขาดด้านชิปประมวลผล AI และ Data Center ที่เติบโตอย่างต่อเนื่อง",
-            "category": "Tech"
-        },
-        {
-            "symbol": "MSFT",
-            "name": "Microsoft Corporation",
-            "exchange": "NASDAQ",
-            "reason": "โครงสร้างรายได้แข็งแกร่งจาก Cloud Enterprise และการต่อยอด AI เชิงพาณิชย์",
-            "category": "Tech"
-        },
-        {
-            "symbol": "AMZN",
-            "name": "Amazon.com, Inc.",
-            "exchange": "NASDAQ",
-            "reason": "การฟื้นตัวของอัตรากำไรค้าปลีกและแรงหนุนจาก AWS ในยุค Cloud-AI",
-            "category": "Consumer Discretionary"
-        },
-        {
-            "symbol": "LLY",
-            "name": "Eli Lilly and Company",
-            "exchange": "NYSE",
-            "reason": "หุ้น Defensive เติบโตสูง ผู้นำยารักษาโรคอ้วนและเบาหวานที่มีดีมานด์มหาศาล",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "BRK.B",
-            "name": "Berkshire Hathaway Inc.",
-            "exchange": "NYSE",
-            "reason": "สินทรัพย์ปลอดภัย ถือเงินสดสูง ทนทานต่อภาวะเศรษฐกิจผันผวนและเงินเฟ้อ",
-            "category": "Financials"
-        },
-        {
-            "symbol": "COST",
-            "name": "Costco Wholesale Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ธุรกิจสินค้าจำเป็นที่มีฐานสมาชิกลอยัลตี้สูง ทนทานต่อแรงกดดันเศรษฐกิจชะลอตัว",
-            "category": "Consumer Defensive"
-        },
-        {
-            "symbol": "TSM",
-            "name": "Taiwan Semiconductor Manufacturing Co.",
-            "exchange": "NYSE",
-            "reason": "ผู้ผลิตชิปขั้นสูงอันดับ 1 ของโลกที่มี Moat แข็งแกร่ง รองรับดีมานด์ AI ทั่วโลก",
-            "category": "Tech"
-        },
-        {
-            "symbol": "ASML",
-            "name": "ASML Holding N.V.",
-            "exchange": "NASDAQ",
-            "reason": "ผู้ผูกขาดเครื่องพิมพ์ชิป EUV ระดับโลก หัวใจสำคัญของอุตสาหกรรมเซมิคอนดักเตอร์",
-            "category": "Tech"
-        },
-        {
-            "symbol": "NVO",
-            "name": "Novo Nordisk A/S",
-            "exchange": "NYSE",
-            "reason": "ยักษ์ใหญ่เฮลธ์แคร์ยุโรป ผู้นำนวัตกรรมยาลดน้ำหนัก Ozempic และ Wegovy",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "SAP",
-            "name": "SAP SE",
-            "exchange": "XETRA",
-            "reason": "ผู้นำซอฟต์แวร์บริหารองค์กรในยุโรป การเติบโตของ Cloud หนุนกระแสเงินสดสม่ำเสมอ",
-            "category": "Tech"
-        },
-        {
-            "symbol": "7203",
-            "name": "Toyota Motor Corporation",
-            "exchange": "TSE",
-            "reason": "ได้รับอานิสงส์จากดีมานด์รถยนต์ไฮบริดทั่วโลก และผลตอบแทนผู้ถือหุ้นที่สูงขึ้น",
-            "category": "Automotive"
-        },
-        {
-            "symbol": "0700",
-            "name": "Tencent Holdings Limited",
-            "exchange": "HKEX",
-            "reason": "มูลค่าหุ้นน่าดึงดูด กระแสเงินสดมั่นคงจากเกมและบริการคลาวด์ พร้อมโครงการซื้อหุ้นคืนมหาศาล",
-            "category": "Communication Services"
-        },
-        {
-            "symbol": "AOT",
-            "name": "Airports of Thailand PCL",
-            "exchange": "SET",
-            "reason": "หุ้นผูกขาดสนามบินหลัก ได้ประโยชน์จากต้นทุนน้ำมันที่ลดลงและการฟื้นตัวของท่องเที่ยว",
-            "category": "Industrials"
-        },
-        {
-            "symbol": "BTC",
-            "name": "Bitcoin",
-            "exchange": "Crypto",
-            "reason": "Digital Gold และสินทรัพย์ป้องกันการด้อยค่าของเงินตรา หนุนโดยเม็ดเงินสถาบันผ่าน Spot ETF",
-            "category": "Crypto"
-        },
-        {
-            "symbol": "ETH",
-            "name": "Ethereum",
-            "exchange": "Crypto",
-            "reason": "โครงสร้างพื้นฐานหลักของ Smart Contracts และ DeFi ได้รับแรงหนุนจากกระแส Tokenization",
-            "category": "Crypto"
-        }
-    ],
+    "global_watchlist": [],
     "news": [
+        {
+            "title": "กรุงเทพธุรกิจ. . จัดพอร์ตให้รอด ช่วงโค้งสุดท้ายของปี | SET Afternoon | 21–12-69\n.\n🟡 หุ้นโลกเขียวสดใสรับสัปดาห์ใหม่ แต่มูลค่าการซื้อขายเริ่มเบาบาง หลังหลายตลาดเตรียมเริ่มทยอยหยุดยาวในช่วงเทศกาลคริสต์มาสและปีใหม่ พร้อมเปิดสูตรจัดพอร์ตส่งท้ายปีเก่ารับปีใหม่ สินทรัพย์ไหนจะอยู่รอด ท่ามกลางสารพัดปัจจัยเสี่ยงรุมเร้า\n.\n💰 อัปเดต \"ข่าวร้อน-ประเด็นฮอต หุ้นรายตัว\"\n.\n📈 พร้อมกลยุทธ์ลงทุนช่วงบ่าย กับ เอกภาวิน สุนทราภิชาติ ผู้ช่วยกรรมการผู้จัดการ สายงานตราสารทุน8 บริษัทหลักทรัพย์ พาย จำกัด (มหาชน)    \n.\n.\nดำเนินรายการโดย : พัทธนันท์ วชิรวงศ์บุรี\n.\nออกอากาศวันจันทร์-ศุกร์ เวลา 13.30 น. ในทุกแพลตฟอร์มออนไลน์ของกรุงเทพธุรกิจ\n.\n#กรุงเทพธุรกิจ #SETAfternoon #stockTH #หุ้นไทย #หุ้นโลก - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNLWJrVmwyZ0VqZ1VkUmRwSjlZZ3NXU3ZLY3JCUXNzOV9QbVV2eGVPZlZRRmh2OE56OUpTeUhobkN4QTBCdnp4QUNTaTNTUmJQVjFXQWlVU0ZQUWhSdXJmTjVfZlBBdmhXYlUxajAwSThQN3lndkYtRGlGUml2Y3dGdWRsUjZQczFZYVBGMndlRXluaFN4S3hJWTUzLUpUbHBQQm5mczk1c1pSZV94UVFHRHA0RmFKb21sUGs5TUNrbWxwb05JRGZ2SHNqcTRsOEhISXlSd05uT2ZLX1dwbDJraE5DMG5KNFBWOFZPRlVtdF9sbXE4a1FiUTNEWmpvVzE1OFFuVDR1REkybGNkeEljd0lHNnZYTGZIWmtTSHpzcG9NUmZvQzVZT2pPOVl0b1BodHpQRXU3N3hvbHJmQVpRVXEtRFRnYlIwalBuTnl4aFBRcGUxcjR4WUdSdUV2c2wyS3NSSVRkU21DdHo2Um53X2lZUFY3WFlBemdRRjloQ1hnV2FQY1l4SlE3aGgxcW15aVhORmJzUE1ON0ZfZXRuQXRySmtQYnBoT29fVU9uZmNyaENreXdld1lfdmJxZEd2SUNOOFVCc0lNR21Bd2htUXcxcUgwSlVyeS1nVWFLalFLTHE2ZHhQaHBIbXlJN19DUi11dWRlU1RsWnJmZ2ZOWDg2SHpXYnd5NDQxS3BmVFZyN1dPdTJEekk3Y2R5ZkFHeGJMaTlmek9TZHc?oc=5",
+            "source": "Facebook",
+            "date": "2026-12-21T08:14:47+00:00"
+        },
+        {
+            "title": "ธุรกิจประกันวินาศภัยปี 69 ลุ้นโต 8.5% รับแรงหนุนโครงการภัยพิบัติแห่งชาติ มองปี 70 ยังโตต่อเนื่อง จับตาความเสี่ยงเศรษฐกิจโลก-ต้นทุนค่าสินไหม-ภัยธรรมชาติ - สำนักข่าวอินโฟเควสท์",
+            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10MmRhUUx0UjMtSWtEMDBYX0g2cXczYlpRUTltOG54WTBMdFJKbkR5dHJJRlkyaFRPU0dpcENnQkd1b0tIWDhWQjloTzR1Qmlx?oc=5",
+            "source": "สำนักข่าวอินโฟเควสท์",
+            "date": "2026-12-21T08:10:52+00:00"
+        },
+        {
+            "title": "หุ้นไทยภาคเช้า ปิดบวก 7.64 จุด ขานรับหุ้นเทคฯ ฟื้น-เม็ดเงินกองทุนลดหย่อนภาษีไหลเข้าหุ้นใหญ่ - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vWU1OOWpGS0dYc1gzZm9UbzlPTWlCa1F3ZVB0U2NUWEtrVTNtek5YeUdXNXNBekJhSVUxZU92QW5ESzZXcm1KVlhhbElkbW92TmpsTmVn?oc=5",
+            "source": "LINE TODAY",
+            "date": "2026-12-21T06:21:20+00:00"
+        },
+        {
+            "title": "คาดหุ้นไทยสัปดาห์นี้แกว่ง 1,420-1,470 จุด ชู 6 หุ้นเด่นรับโซลาร์ภาคประชาชน - The Bangkok Insight",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tTFF6ZTJEZi02MkJ0eW9UYXJ0QW5WdC1GWjcteEpGbFhSaDh5N1RKNi1ZdEhQc1Y5SDh1S1FoeUVvdDQ2U0VJYllfVUhFMHJnVTBxNUhaV1NTdldMcWx2LU96V3pqQkVPX3FVZDRlaFhJSEdtYmc?oc=5",
+            "source": "The Bangkok Insight",
+            "date": "2026-12-21T04:07:38+00:00"
+        },
+        {
+            "title": "โลกกำลังเปลี่ยนเกม 4 วิกฤต เขย่าเศรษฐกิจโลก - TNN Thailand",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KRjA0OFdUcGRIZW1kRktxaWtPUFpkb1lma3JNcTh3ak5ZdzFiZmRkSW1JNXdLeExhLVEwWndhemFJWEJpdmNmLWMzVzNIM1RKV09z?oc=5",
+            "source": "TNN Thailand",
+            "date": "2026-12-21T03:00:00+00:00"
+        },
+        {
+            "title": "เสียงเตือน ‘วอลล์สตรีท’!..กับหุ้นไทยปี 2570 - ข่าวหุ้นธุรกิจออนไลน์",
+            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Cck5OZW5tVzBxOE44a3RIYk1ITHd5b2NIVWkzZWFaLVJkaXEwNUh6M2FKOVNQX2p5MFNIRkZNdWF4RWcxbHN3Mm5IbUs4UQ?oc=5",
+            "source": "ข่าวหุ้นธุรกิจออนไลน์",
+            "date": "2026-12-20T23:40:36+00:00"
+        },
         {
             "title": "แบงก์วอลล์สตรีทเตือนหุ้นไทยเสี่ยงถูกกดดัน เซ่นสหรัฐฯ คุม ...",
             "url": "https://www.ryt9.com/s/iq/12863796",
@@ -284,42 +214,6 @@
             "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1tNEI3RmxVZWV4aXFEZ01pQ1RWaGpZMzJqSXdnMTNYVE1rU2VCVkFIeFVSX21LVGdKNVhWUFJqNlMta2ZmY3Y1b1BR?oc=5",
             "source": "RYT9",
             "date": "2026-12-14T12:37:03+00:00"
-        },
-        {
-            "title": "หุ้นไทย Sideway จับตารัฐเดินหน้า Quick Win | 14 ธ.ค. 69 | การเงินธนาคาร - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14cUx1TnN3eUhVXzROWWwwSzFhbUQweFpnM0NFVG5uX2NFcEREek51V2ZOa001RFVUTnowd0w3QTJUWW5ueXZyeTg0S2xGVnpXV1pWMl9n?oc=5",
-            "source": "LINE TODAY",
-            "date": "2026-12-14T11:09:24+00:00"
-        },
-        {
-            "title": "เปิด 8 ความเสี่ยงเศรษฐกิจโลกปี 2027 จากรุ่งเรืองสู่เปราะบาง จับตาระเบิดเวลา AI-หนี้-น้ำมัน-สงคราม - www.thairath.co.th",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45SnFTbnpVNUUwelB2dzFKZUxlNkgzRmE2OC1iUHZhNU54TWJuQUY5bWNhd0s2bVJHaTJlUFZUYlFwSmFkd2lITHFUTFBWR2pIbG1KQnY2YlBhNk9jeXhLcXV4d2tKd2FQR042VUR6amdrQ2NMWVE?oc=5",
-            "source": "www.thairath.co.th",
-            "date": "2026-12-14T10:59:09+00:00"
-        },
-        {
-            "title": "“ทิสโก้” ชี้หุ้นไทยผงาดเบอร์ 1 อาเซียน กำไร บจ.โต 30% ลุ้นปี 70 แตะ 1,600 จุด - ข่าวหุ้นธุรกิจออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIZWxUV29tc3cxUmhvWW9LX3Fha1JmeU5vZ01XdGNORGRnc1BFaDBxV1YwYTlKWkJtTnc3R1B5UmhNZW95RVNGZjZhWQ?oc=5",
-            "source": "ข่าวหุ้นธุรกิจออนไลน์",
-            "date": "2026-12-14T09:18:08+00:00"
-        },
-        {
-            "title": "วิกฤติประชากรไทย คนเกิดน้อย ดร.นิเวศน์ เตือนเปลี่ยนเกมลงทุน ที่ดิน-หุ้นไทยต้องคิดใหม่ - Thairath.co.th",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBldXBpOXlFcVc3QTkzVWc5U1J5MUFza0RLeUNpTDBad19LVDZmNW56YlFHb3BJSXFJN3Jzb3poaWhTYmNlaEN4dGhQYUlsMWc0ZmlYMTgyVXJzUXZ6ZERGck5YdUZvWW9fY2c?oc=5",
-            "source": "Thairath.co.th",
-            "date": "2026-12-14T03:56:50+00:00"
-        },
-        {
-            "title": "หุ้นไทย ปิดลบ 19.41 จุด เผชิญแรงกดดัน AI ชะลอ-ราคาน้ำมันลด-ดอลลาร์แข็งค่า | การเงินธนาคาร - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qUXVDU1hGZ3diTXgtYlpuMnFUY3gyLTlfZHdibzM0a01BM2d3ZWdVM19oREF2SFFKbm5hZWFqd25hRWVhLW4yQndiYzhfM3ZnUVhHWWtn?oc=5",
-            "source": "LINE TODAY",
-            "date": "2026-12-11T11:16:05+00:00"
-        },
-        {
-            "title": "\"เศรษฐกิจโลก\" ถูกแขวนบน 5 ความเสี่ยง เมื่อดอกเบี้ยเฟดสูงและนานเกินไป - TNN Thailand",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE05WDExLWpsLVd3UkN2Uk81WWpFQmxqZk1GRFV5Zk1aNDZtVWtFaUZPaURhQ3NGZjN2UVBjdnI5NWdwVTlKT3BhVzh3d1c0MzItTHQ5N3dhLTNaTkdWaDlzTWxEbw?oc=5",
-            "source": "TNN Thailand",
-            "date": "2026-12-11T07:14:22+00:00"
         }
     ]
 }
