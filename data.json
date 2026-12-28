@@ -1,206 +1,118 @@
 {
-    "last_updated": "2026-12-25T16:57:40.984216+07:00",
+    "last_updated": "2026-12-28T17:58:23.710520+07:00",
     "summary": {
-        "total_value_thb": 31492.31653371882,
-        "total_profit_thb": 2470.0868431550116,
-        "total_profit_percent": 8.511016794681794
+        "total_value_thb": 31493.428145384794,
+        "total_profit_thb": 2472.3694746228903,
+        "total_profit_percent": 8.51922565152232
     },
     "assets": [
         {
             "symbol": "SCB",
             "shares": 100,
             "cost_per_unit_thb": 136.0,
-            "current_price_thb": 155.5,
-            "total_value_thb": 15550.0,
-            "profit_thb": 1950.0,
-            "profit_percent": 14.338235294117647
+            "current_price_thb": 156.0,
+            "total_value_thb": 15600.0,
+            "profit_thb": 2000.0,
+            "profit_percent": 14.705882352941178
         },
         {
             "symbol": "SIRI",
             "shares": 2000,
             "cost_per_unit_thb": 1.41,
-            "current_price_thb": 1.440000057220459,
-            "total_value_thb": 2880.000114440918,
-            "profit_thb": 60.00011444091797,
-            "profit_percent": 2.127663632656666
+            "current_price_thb": 1.4299999475479126,
+            "total_value_thb": 2859.999895095825,
+            "profit_thb": 39.999895095825195,
+            "profit_percent": 1.418435996305858
         },
         {
             "symbol": "OSP",
             "shares": 40,
             "cost_per_unit_thb": 15.23,
-            "current_price_thb": 19.950000762939453,
-            "total_value_thb": 798.0000305175781,
-            "profit_thb": 188.80003051757808,
-            "profit_percent": 30.991469224815837
+            "current_price_thb": 19.850000381469727,
+            "total_value_thb": 794.0000152587891,
+            "profit_thb": 184.80001525878902,
+            "profit_percent": 30.334867901967993
         },
         {
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.764314041477316,
-            "total_value_thb": 10451.964811482781,
-            "profit_thb": 451.96526052278205,
-            "profit_percent": 4.519652808178311
+            "current_price_thb": 11.757401830555553,
+            "total_value_thb": 10445.823681190857,
+            "profit_thb": 445.8241302308579,
+            "profit_percent": 4.458241502501456
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3646.699951171875,
-            "cost_per_unit_thb": 136508.91367149353,
-            "current_price_thb": 124133.66967654414,
-            "total_value_thb": 1812.3515772775445,
-            "profit_thb": -180.67856232626104,
-            "profit_percent": -9.065520823592669
+            "current_price_usd": 3611.10009765625,
+            "cost_per_unit_thb": 136428.70683574677,
+            "current_price_thb": 122849.62697529607,
+            "total_value_thb": 1793.6045538393225,
+            "profit_thb": -198.25456596258027,
+            "profit_percent": -9.953242375007795
         }
     ],
     "ai_analysis": {
-        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> ตลาดหุ้นไทยได้รับแรงหนุนจากแรงซื้อในกลุ่มธนาคารและหุ้นปันผลสูง ควบคู่กับความหวังเชิงนโยบายกระตุ้นเศรษฐกิจ เช่น โครงการบ้านหลังแรก และการลุ้น ครม. เคาะสิทธิประโยชน์กองทุน TISA</li><li><b>ปัจจัยลบ:</b> โบรกเกอร์ประเมิน Upside ดัชนียังจำกัด โอกาสเกิด Santa Rally มีน้อย ขณะที่ตลาด IPO ซบเซาหนักสุดในรอบ 24 ปี สะท้อนความเชื่อมั่นและสภาพคล่องในประเทศที่ยังเปราะบาง</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยบวก:</b> กระแส De-globalization (การสิ้นสุดยุคโลกาภิวัตน์) และความเสี่ยงด้านภูมิรัฐศาสตร์ หนุนบทบาทของทองคำในฐานะสินทรัพย์ปลอดภัยและเครื่องมือกระจายความเสี่ยงของทุนสำรองระดับโลกในระยะยาว</li><li><b>ปัจจัยลบ:</b> ความไม่แน่นอนของนโยบายเศรษฐกิจสหรัฐฯ และแรงกดดันจากเงินเฟ้อในระยะสั้น ส่งผลให้ราคาทองคำผันผวนและเผชิญแรงขายทำกำไรเป็นระยะ</li></ul>",
+        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> มีแรงซื้อพยุงในกลุ่มธนาคารพาณิชย์และหุ้นปันผลสูง พร้อมความหวังเม็ดเงินต่างชาติและการขับเคลื่อนมาตรการกระตุ้นเศรษฐกิจใหม่ เช่น TISA ในระยะถัดไป</li><li><b>ปัจจัยลบ:</b> ดัชนีตลาดหุ้นไทยยังมี upside จำกัด ไร้สัญญาณ 'Santa Rally' ในช่วงปลายปี ประกอบกับความเสี่ยงเชิงโครงสร้างและการสิ้นสุดยุคโลกาภิวัตน์ที่อาจกระทบต่อการเติบโตทางเศรษฐกิจและตลาดหุ้นเกิดใหม่</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยบวก:</b> ความเสี่ยงด้านภูมิรัฐศาสตร์และการปรับโครงสร้างระเบียบเศรษฐกิจโลก (De-globalization) ส่งผลให้ทองคำมีบทบาทสำคัญในฐานะสินทรัพย์ปลอดภัยเพื่อป้องกันความเสี่ยงระยะยาว</li><li><b>ปัจจัยลบ:</b> ราคาทองคำอยู่ในช่วงพักฐานเชิงเทคนิคและความผันผวนของทิศทางเงินเฟ้อโลก ส่งผลให้มีแรงกดดันราคาในระยะสั้น</li></ul>",
         "recommendations": {
             "SCB": {
                 "action": "HOLD",
-                "reason": "กำไรสะสม 14.34% ยังมีแรงหนุนจากกระแสเงินทุนไหลเข้าหุ้นแบงก์และอัตราปันผลที่แข็งแกร่ง แนะนำถือรอรับเงินปันผล"
+                "reason": "มีกำไรสะสม 14.71% และยังได้รับปัจจัยหนุนจากแรงซื้อกลุ่มแบงก์และปันผล จึงควรถือครองต่อเพื่อรับผลตอบแทน"
             },
             "SIRI": {
                 "action": "HOLD",
-                "reason": "กำไร 2.13% มีแนวโน้มได้รับอานิสงส์เชิงบวกจากมาตรการกระตุ้นอสังหาริมทรัพย์โครงการบ้านหลังแรกของภาครัฐ"
+                "reason": "ราคาอยู่ในระดับทรงตัวกำไร 1.42% ควรถือเพื่อรับเงินปันผลระหว่างรอการฟื้นตัวของภาคอสังหาริมทรัพย์"
             },
             "OSP": {
                 "action": "SELL",
-                "reason": "กำไรสูงถึง 30.99% ท่ามกลางสภาวะตลาดรวมที่มี Upside จำกัด แนะนำขายทำกำไร (Take Profit) บางส่วนเพื่อล็อกผลตอบแทน"
+                "reason": "กำไรพุ่งสูงแตะ 30.33% ท่ามกลางภาวะตลาดรวมที่มี Upside จำกัด จึงเป็นจังหวะเหมาะสมในการขายทำกำไร (Take Profit) บางส่วน"
             },
             "K-US500XUH": {
                 "action": "HOLD",
-                "reason": "กำไร 4.52% หุ้นสหรัฐฯ ยังคงมีแรงขับเคลื่อนระยะยาวจากธีม AI และนวัตกรรมเทคโนโลยี แม้เผชิญความผันผวนด้านนโยบายการค้า"
+                "reason": "กำไร 4.46% และยังได้ประโยชน์จากกระแสขับเคลื่อนหุ้นเทคโนโลยีและ AI ในระดับโลก แม้ต้องระวังความผันผวนจากเงินเฟ้อ"
             },
             "MTS-GOLD": {
                 "action": "BUY",
-                "reason": "ขาดทุน 9.07% แต่ภาพใหญ่ของทองคำยังมีปัจจัยหนุนจากยุค De-globalization แนะนำทยอยสะสมถัวเฉลี่ยต้นทุนเพื่อกระจายความเสี่ยงพอร์ต"
+                "reason": "ผลการดำเนินงานติดลบ 9.95% เข้าสู่โซนน่าทยอยสะสมถัวเฉลี่ยเพื่อเก็งกำไรระยะยาวตามบทบาทสินทรัพย์ปลอดภัยในยุคโลกเปลี่ยนทิศ"
             }
         },
         "daily_picks": [
             {
-                "symbol": "SPALI",
-                "name": "บริษัท ศุภาลัย จำกัด (มหาชน)",
-                "reason": "รับอานิสงส์โดยตรงจากมาตรการบ้านหลังแรกของภาครัฐ พร้อมฐานะทางการเงินแกร่งและจ่ายปันผลสูง",
-                "tag": "Dividend"
+                "symbol": "DELTA",
+                "name": "บมจ.เดลต้า อีเลคโทรนิคส์ (ประเทศไทย)",
+                "reason": "ได้รับแรงหนุนจากคำแนะนำกลุ่มอิเล็กทรอนิกส์และเป็นหัวใจสำคัญของธีมการลงทุน AI และดาต้าเซ็นเตอร์ระดับโลก",
+                "tag": "Tech"
             },
             {
-                "symbol": "DELTA",
-                "name": "บริษัท เดลต้า อีเลคโทรนิคส์ (ประเทศไทย) จำกัด (มหาชน)",
-                "reason": "สอดรับคำแนะนำโบรกเกอร์กลุ่มอิเล็กทรอนิกส์และเมกะเทรนด์โครงสร้างพื้นฐาน Data & AI ของประเทศ",
-                "tag": "Tech"
+                "symbol": "THAI",
+                "name": "บมจ.การบินไทย",
+                "reason": "มีปัจจัยบวกเฉพาะตัวจากการแต่งตั้ง CEO หญิงคนแรกเพื่อเร่งเครื่องแผนฟื้นฟูกิจการและสร้างการเติบโตครั้งใหม่",
+                "tag": "Turnaround"
             }
         ]
     },
-    "global_watchlist": [
-        {
-            "symbol": "NVDA",
-            "name": "NVIDIA Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำผูกขาดชิปประมวลผล AI และ Data Center ที่เป็นแกนหลักของการปฏิวัติโครงสร้างพื้นฐานทั่วโลก",
-            "category": "Tech"
-        },
-        {
-            "symbol": "MSFT",
-            "name": "Microsoft Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำระบบคลาวด์และซอฟต์แวร์ที่ผสาน Generative AI เชิงพาณิชย์ได้อย่างแข็งแกร่งและสร้างกระแสเงินสดต่อเนื่อง",
-            "category": "Tech"
-        },
-        {
-            "symbol": "TSM",
-            "name": "Taiwan Semiconductor Manufacturing Company",
-            "exchange": "NYSE",
-            "reason": "โรงหล่อชิปขั้นสูงอันดับ 1 ของโลก เป็นหัวใจสำคัญของห่วงโซ่อุปทานเทคโนโลยี AI ท่ามกลางกระแส Deglobalization",
-            "category": "Tech"
-        },
-        {
-            "symbol": "ASML",
-            "name": "ASML Holding N.V.",
-            "exchange": "Euronext",
-            "reason": "ผู้ผูกขาดเครื่องจักรผลิตชิปขั้นสูง EUV รายเดียวในโลก ได้รับอานิสงส์จากการตั้งโรงงานชิปทั่วโลก",
-            "category": "Tech"
-        },
-        {
-            "symbol": "AMZN",
-            "name": "Amazon.com, Inc.",
-            "exchange": "NASDAQ",
-            "reason": "การเติบโตอย่างมั่นคงของ AWS โครงสร้างพื้นฐาน Cloud/AI ควบคู่กับประสิทธิภาพการทำกำไรของธุรกิจอีคอมเมิร์ซ",
-            "category": "Tech"
-        },
-        {
-            "symbol": "BTC",
-            "name": "Bitcoin",
-            "exchange": "Crypto",
-            "reason": "ทองคำดิจิทัล สินทรัพย์ป้องกันความเสี่ยงจากเงินเฟ้อและการเสื่อมค่าของเงินตราในยุคแบ่งขั้วอำนาจโลก",
-            "category": "Crypto"
-        },
-        {
-            "symbol": "ETH",
-            "name": "Ethereum",
-            "exchange": "Crypto",
-            "reason": "โครงสร้างพื้นฐานหลักของการเงินไร้ศูนย์กลาง (DeFi) และการแปลงสินทรัพย์ในโลกจริงเป็นโทเคน (RWA Tokenization)",
-            "category": "Crypto"
-        },
-        {
-            "symbol": "NEM",
-            "name": "Newmont Corporation",
-            "exchange": "NYSE",
-            "reason": "ผู้ผลิตทองคำรายใหญ่ระดับโลก ได้รับประโยชน์โดยตรงจากแนวโน้มราคาทองคำขาขึ้นในยุคโลกเดือดและความไม่แน่นอนทางภูมิรัฐศาสตร์",
-            "category": "Commodities"
-        },
-        {
-            "symbol": "RHM",
-            "name": "Rheinmetall AG",
-            "exchange": "XETRA",
-            "reason": "อานิสงส์จากงบประมาณด้านความมั่นคงและการป้องกันประเทศในยุโรปที่พุ่งสูงขึ้นอย่างต่อเนื่อง",
-            "category": "Defense"
-        },
-        {
-            "symbol": "LMT",
-            "name": "Lockheed Martin Corporation",
-            "exchange": "NYSE",
-            "reason": "หุ้นป้องกันความเสี่ยงทางภูมิรัฐศาสตร์ พร้อมกระแสเงินสดและเงินปันผลที่แข็งแกร่งจากสัญญาจัดซื้อระยะยาวของรัฐบาลสหรัฐฯ",
-            "category": "Defense"
-        },
-        {
-            "symbol": "NOVO-B",
-            "name": "Novo Nordisk A/S",
-            "exchange": "OMX Nordic Copenhagen",
-            "reason": "การเติบโตอย่างก้าวกระโดดของยารักษาโรคเบาหวานและลดน้ำหนัก (GLP-1) ที่ยังมีอุปสงค์ทั่วโลกมหาศาล",
-            "category": "Healthcare"
-        },
-        {
-            "symbol": "8058",
-            "name": "Mitsubishi Corporation",
-            "exchange": "Tokyo Stock Exchange",
-            "reason": "หุ้นกลุ่มการค้าและพลังงานยักษ์ใหญ่ของญี่ปุ่น กระจายความเสี่ยงระดับโลก จ่ายปันผลสูงและได้รับแรงหนุนจาก Warren Buffett",
-            "category": "Value"
-        },
-        {
-            "symbol": "DELTA",
-            "name": "Delta Electronics (Thailand) PCL",
-            "exchange": "SET",
-            "reason": "ผู้ผลิตชิ้นส่วนอิเล็กทรอนิกส์และ Power Supply ชั้นนำ ที่เชื่อมโยงกับซัพพลายเชน AI Data Center ระดับโลก",
-            "category": "Tech"
-        },
-        {
-            "symbol": "BBL",
-            "name": "Bangkok Bank PCL",
-            "exchange": "SET",
-            "reason": "ธนาคารพาณิชย์ที่มีพอร์ตสินเชื่อธุรกิจระหว่างประเทศแข็งแกร่ง มีเงินกองทุนมั่นคงและให้อัตราผลตอบแทนเงินปันผลสูง",
-            "category": "Financials"
-        },
-        {
-            "symbol": "GOOGL",
-            "name": "Alphabet Inc.",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำเทคโนโลยี Search Engine และ AI เชิงลึก มีฐานข้อมูลมหาศาล พร้อมความสามารถในการแข่งขันด้าน AI Ecosystem",
-            "category": "Tech"
-        }
-    ],
+    "global_watchlist": [],
     "news": [
+        {
+            "title": "เฟ้นหุ้นดาวเด่น รับปีใหม่ 2570 | SET Afternoon | 28-12-69",
+            "url": "https://www.bangkokbiznews.com/finance/stock/1266530",
+            "source": "กรุงเทพธุรกิจ",
+            "date": "2026-12-28T07:45:00+00:00"
+        },
+        {
+            "title": "EXIM BANK รับโจทย์ Reinvent Thailand พลิกศักยภาพธุรกิจไทย สร้างโอกาสเติบโตใหม่ ...",
+            "url": "https://www.mitihoon.com/2026/12/28/708285/",
+            "source": "มิติหุ้น",
+            "date": "2026-12-28T01:56:00+00:00"
+        },
+        {
+            "title": "ลุ้นต่างชาติหอบเงิน 2 แสนล้านเข้าหุ้นไทยปี 70 จับตาจุดเปลี่ยน ...",
+            "url": "https://www.thansettakij.com/finance/stockmarket/676631",
+            "source": "ฐานเศรษฐกิจ",
+            "date": "2026-12-28T00:15:00+00:00"
+        },
         {
             "title": "\"วรางคณา ลือโรจน์วงศ์\" ผงาดนั่ง CEO หญิงคนแรก \"การบินไทย\" พลิก ...",
             "url": "https://www.kaohoon.com/news/892101",
@@ -302,24 +214,6 @@
             "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxNLWJrVmwyZ0VqZ1VkUmRwSjlZZ3NXU3ZLY3JCUXNzOV9QbVV2eGVPZlZRRmh2OE56OUpTeUhobkN4QTBCdnp4QUNTaTNTUmJQVjFXQWlVU0ZQUWhSdXJmTjVfZlBBdmhXYlUxajAwSThQN3lndkYtRGlGUml2Y3dGdWRsUjZQczFZYVBGMndlRXluaFN4S3hJWTUzLUpUbHBQQm5mczk1c1pSZV94UVFHRHA0RmFKb21sUGs5TUNrbWxwb05JRGZ2SHNqcTRsOEhISXlSd05uT2ZLX1dwbDJraE5DMG5KNFBWOFZPRlVtdF9sbXE4a1FiUTNEWmpvVzE1OFFuVDR1REkybGNkeEljd0lHNnZYTGZIWmtTSHpzcG9NUmZvQzVZT2pPOVl0b1BodHpQRXU3N3hvbHJmQVpRVXEtRFRnYlIwalBuTnl4aFBRcGUxcjR4WUdSdUV2c2wyS3NSSVRkU21DdHo2Um53X2lZUFY3WFlBemdRRjloQ1hnV2FQY1l4SlE3aGgxcW15aVhORmJzUE1ON0ZfZXRuQXRySmtQYnBoT29fVU9uZmNyaENreXdld1lfdmJxZEd2SUNOOFVCc0lNR21Bd2htUXcxcUgwSlVyeS1nVWFLalFLTHE2ZHhQaHBIbXlJN19DUi11dWRlU1RsWnJmZ2ZOWDg2SHpXYnd5NDQxS3BmVFZyN1dPdTJEekk3Y2R5ZkFHeGJMaTlmek9TZHc?oc=5",
             "source": "Facebook",
             "date": "2026-12-21T08:14:47+00:00"
-        },
-        {
-            "title": "ธุรกิจประกันวินาศภัยปี 69 ลุ้นโต 8.5% รับแรงหนุนโครงการภัยพิบัติแห่งชาติ มองปี 70 ยังโตต่อเนื่อง จับตาความเสี่ยงเศรษฐกิจโลก-ต้นทุนค่าสินไหม-ภัยธรรมชาติ - สำนักข่าวอินโฟเควสท์",
-            "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10MmRhUUx0UjMtSWtEMDBYX0g2cXczYlpRUTltOG54WTBMdFJKbkR5dHJJRlkyaFRPU0dpcENnQkd1b0tIWDhWQjloTzR1Qmlx?oc=5",
-            "source": "สำนักข่าวอินโฟเควสท์",
-            "date": "2026-12-21T08:10:52+00:00"
-        },
-        {
-            "title": "หุ้นไทยภาคเช้า ปิดบวก 7.64 จุด ขานรับหุ้นเทคฯ ฟื้น-เม็ดเงินกองทุนลดหย่อนภาษีไหลเข้าหุ้นใหญ่ - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vWU1OOWpGS0dYc1gzZm9UbzlPTWlCa1F3ZVB0U2NUWEtrVTNtek5YeUdXNXNBekJhSVUxZU92QW5ESzZXcm1KVlhhbElkbW92TmpsTmVn?oc=5",
-            "source": "LINE TODAY",
-            "date": "2026-12-21T06:21:20+00:00"
-        },
-        {
-            "title": "เปิดลิสต์ 10 “หุ้นไทย ขวัญใจนักวิเคราะห์ - TNN Thailand",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nYlFjVUY3c3ZScHhmNFA0SlhpMm5lcXRDQlpHMXdBMXl1eExJX0htVnBncndJZnUwYlNlZHFXWGhTWnJBb1p5TlhNMW9iN3FyeVJrWmtQdTIzYm9ROGFYMmU3dw?oc=5",
-            "source": "TNN Thailand",
-            "date": "2026-12-21T05:33:53+00:00"
         }
     ]
 }
