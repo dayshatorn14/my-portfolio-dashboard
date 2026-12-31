@@ -1,9 +1,9 @@
 {
-    "last_updated": "2026-12-30T17:24:17.801604+07:00",
+    "last_updated": "2026-12-31T17:11:50.571753+07:00",
     "summary": {
-        "total_value_thb": 31566.12392743692,
-        "total_profit_thb": 2549.16371430708,
-        "total_profit_percent": 8.785081881711417
+        "total_value_thb": 29767.069560787335,
+        "total_profit_thb": 738.984994563205,
+        "total_profit_percent": 2.5457587216176747
     },
     "assets": [
         {
@@ -37,170 +37,200 @@
             "symbol": "K-US500XUH",
             "shares": 888.4466,
             "cost_per_unit_thb": 11.2556,
-            "current_price_thb": 11.670980488695548,
-            "total_value_thb": 10369.042933847899,
-            "profit_thb": 369.0433828878995,
-            "profit_percent": 3.690433994594243
+            "current_price_thb": 11.632741322735654,
+            "total_value_thb": 10335.069476863995,
+            "profit_thb": 335.0699259039957,
+            "profit_percent": 3.3506994094997635
         },
         {
             "symbol": "MTS-GOLD",
             "shares": 0.0146,
             "cost_per_unit_usd": 4010.25,
-            "current_price_usd": 3561.0,
-            "cost_per_unit_thb": 136147.99055957794,
-            "current_price_thb": 120895.95271682739,
-            "total_value_thb": 1765.0809096656799,
-            "profit_thb": -222.67975250415816,
-            "profit_percent": -11.202543482326545
+            "current_price_usd": 0,
+            "cost_per_unit_thb": 136909.93255233765,
+            "current_price_thb": 0.0,
+            "total_value_thb": 0.0,
+            "profit_thb": -1998.8850152641296,
+            "profit_percent": -100.0
         }
     ],
     "ai_analysis": {
-        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> ตลาดหุ้นไทยได้รับแรงหนุนจากเม็ดเงิน Window Dressing และการคาดการณ์เงินทุนต่างชาติ (FDI) ไหลเข้าสู่ธีม Data Center และวัฏจักร AI ฟื้นตัว หนุนเป้าหมาย SET สู่ 1,710 จุด</li><li><b>ปัจจัยที่ต้องติดตาม:</b> การฟื้นตัวของเศรษฐกิจในประเทศ และความท้าทายในกลุ่มสินเชื่อไมโครไฟแนนซ์ที่มีแนวโน้มกำไรชะลอตัว</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยลบ:</b> กระแสข่าวเทคโนโลยีสังเคราะห์ทองคำแท้และเพชรแท้ในระดับอุตสาหกรรม สร้างแรงกดดันเชิงจิตวิทยาต่อสถานะสินทรัพย์ปลอดภัยและตัวรักษามูลค่า</li><li><b>ปัจจัยเชิงโครงสร้าง:</b> ความเชื่อมั่นระยะยาวอาจถูกท้าทายจากความเป็นไปได้ของอุปทานใหม่ ส่งผลให้มีแรงเทขายในระยะสั้นและจำกัด Upside ของราคา</li></ul>",
+        "market_analysis": "<h4>📈 ปัจจัยที่มีผลต่อตลาดหุ้น</h4><ul><li><b>ปัจจัยบวก:</b> เม็ดเงินกองทุนและ Window Dressing ช่วงปลายปีหนุนดัชนี SET พร้อมแรงหนุนจากการลงทุนโดยตรงจากต่างประเทศ (FDI) และกระแสการลงทุนใน Data Center ขานรับเศรษฐกิจไทยปี 2570</li><li><b>ปัจจัยลบ/ความเสี่ยง:</b> ความกังวลความเสี่ยงเศรษฐกิจโลกปี 2027 ประเด็นฟองสบู่ AI การเมืองระหว่างประเทศ (จีน-ไต้หวัน) และระดับหนี้สาธารณะของสหรัฐฯ ที่อาจเพิ่มความผันผวนต่อกระแสเงินทุน</li></ul><h4>🪙 ปัจจัยที่มีผลต่อทองคำ</h4><ul><li><b>ปัจจัยลบ:</b> ข่าวเทคโนโลยีใหม่และการสังเคราะห์แร่ที่ท้าทายมูลค่าของสินทรัพย์ปลอดภัยดั้งเดิม รวมถึงความผันผวนร่วมกับสินทรัพย์เสี่ยงอย่างคริปโทและเทคโนโลยี</li><li><b>ปัจจัยบวก:</b> ความเสี่ยงด้านภูมิรัฐศาสตร์ หนี้สหรัฐฯ และความไม่แน่นอนของเศรษฐกิจโลกยังเป็นแรงหนุนสำคัญให้ทองคำทำหน้าที่เป็นสินทรัพย์ป้องกันความเสี่ยง (Safe Haven) ในระยะยาว</li></ul>",
         "recommendations": {
             "SCB": {
                 "action": "HOLD",
-                "reason": "กำไรเติบโตเด่น 15.81% แนะนำถือต่อเนื่องเพื่อรับอานิสงส์จากเม็ดเงินลงทุนต่างชาติและภาพรวมตลาดหุ้นไทยที่ฟื้นตัว"
+                "reason": "กำไรสะสม 15.81% มีแรงซื้อกลุ่มแบงก์ใหญ่หนุนดัชนีและอัตราเงินปันผลแข็งแกร่ง แนะนำถือเพื่อรับผลตอบแทนต่อเนื่อง"
             },
             "SIRI": {
                 "action": "HOLD",
-                "reason": "รักษาสถานะบวกเล็กน้อยที่ 2.13% ยังคงถือรับปันผลและรอรับประโยชน์จากการฟื้นตัวของการลงทุนในประเทศ"
+                "reason": "กำไร 2.13% ราคาแกว่งทรงตัว ได้รับอานิสงส์เชิงบวกจากการฟื้นตัวของเศรษฐกิจและการลงทุน FDI ที่คาดว่าจะหนุนกำลังซื้ออสังหาฯ"
             },
             "OSP": {
                 "action": "SELL",
-                "reason": "ผลตอบแทนทะลุเป้าหมาย 31.65% แนะนำทยอยขายทำกำไรเพื่อล็อกกำไรและเพิ่มสภาพคล่องในพอร์ต"
+                "reason": "กำไรโดดเด่นถึง 31.65% แนะนำทยอยขายทำกำไร (Take Profit) บางส่วนเพื่อล็อกผลตอบแทนและลดความเสี่ยงจากความผันผวนของตลาด"
             },
             "K-US500XUH": {
                 "action": "HOLD",
-                "reason": "มีกำไร 3.69% แนะนำถือต่อเพื่อรับประโยชน์จากวัฏจักรการเติบโตของธีม AI และเศรษฐกิจโลกในระยะยาว"
+                "reason": "กำไร 3.35% แม้มีกระแสเตือนฟองสบู่ AI แต่ดัชนียังมีกระจายตัวในกลุ่มธุรกิจขนาดใหญ่ แนะนำถือครองเพื่อสร้างสมดุลพอร์ตระยะยาว"
             },
             "MTS-GOLD": {
-                "action": "SELL",
-                "reason": "ติดลบ 11.20% ประกอบกับความเสี่ยงเชิงจิตวิทยาจากข่าวนวัตกรรมทองคำสังเคราะห์ แนะนำตัดขาดทุนเพื่อลดความเสี่ยง"
+                "action": "HOLD",
+                "reason": "ระบบแสดงราคาผิดปกติชั่วคราวและมีกระแสข่าวกระทบจิตวิทยา แนะนำถือรอการอัปเดตราคาตลาดจริงเพื่อประเมินสถานะ"
             }
         },
         "daily_picks": [
             {
                 "symbol": "WHA",
-                "name": "WHA Corporation Public Company Limited",
-                "reason": "รับอานิสงส์โดยตรงจากเม็ดเงิน FDI รอบใหม่และการขยายตัวของพื้นที่รองรับ Data Center และนิคมอุตสาหกรรม",
-                "tag": "Growth"
+                "name": "บมจ. ดับบลิวเอชเอ คอร์ปอเรชั่น",
+                "reason": "รับอานิสงส์โดยตรงจากการทะลักของเม็ดเงิน FDI รอบใหม่และการขยายตัวของกลุ่ม Data Center ในไทย",
+                "tag": "Growth / FDI"
             },
             {
                 "symbol": "GULF",
-                "name": "Gulf Energy Development Public Company Limited",
-                "reason": "ได้แรงหนุนเชิงบวกจากการเป็นผู้เล่นหลักในโครงการ Data Center พลังงานสะอาด สอดรับกับวัฏจักร AI ขาขึ้น",
-                "tag": "Tech"
+                "name": "บมจ. กัลฟ์ เอ็นเนอร์จี ดีเวลลอปเมนท์",
+                "reason": "ผู้นำด้านพลังงานและโครงสร้างพื้นฐานดิจิทัล รับแรงหนุนเชิงบวกจากการเติบโตของเทคโนโลยี AI และ Data Center",
+                "tag": "Tech / Infrastructure"
             }
         ]
     },
     "global_watchlist": [
         {
-            "symbol": "NVDA",
-            "name": "NVIDIA Corporation",
-            "exchange": "NASDAQ",
-            "reason": "ผู้นำสูงสุดด้านชิปประมวลผล AI และโครงสร้างพื้นฐาน Data Center ระดับโลก",
-            "category": "Semiconductors"
-        },
-        {
             "symbol": "MSFT",
             "name": "Microsoft Corporation",
             "exchange": "NASDAQ",
-            "reason": "ผู้นำด้าน Enterprise Cloud และการผสาน generative AI สู่บริการธุรกิจ",
-            "category": "Tech / Cloud"
+            "reason": "ผู้นำด้าน Enterprise AI และ Cloud ผ่าน Azure ที่มีกระแสเงินสดแข็งแกร่ง ทนทานต่อความผันผวนของตลาด",
+            "category": "Tech"
+        },
+        {
+            "symbol": "NVDA",
+            "name": "NVIDIA Corporation",
+            "exchange": "NASDAQ",
+            "reason": "โครงสร้างพื้นฐานฮาร์ดแวร์ AI และ Data Center ที่ยังคงมีความต้องการสูงต่อเนื่องในระดับสากล",
+            "category": "Tech"
         },
         {
             "symbol": "TSM",
             "name": "Taiwan Semiconductor Manufacturing Co.",
             "exchange": "NYSE",
-            "reason": "ผู้ผูกขาดการผลิตชิปประมวลผลขั้นสูง (Advanced Nodes) ให้กับบริษัทเทคโนโลยีชั้นนำทั่วโลก",
-            "category": "Semiconductors"
+            "reason": "ผู้ผลิตชิปขั้นสูงรายใหญ่ที่สุดในโลก เป็นกระดูกสันหลังของห่วงโซ่อุปทาน AI และเทคโนโลยีโลก",
+            "category": "Tech"
         },
         {
-            "symbol": "BTC",
-            "name": "Bitcoin",
-            "exchange": "Global Crypto Market",
-            "reason": "สินทรัพย์ทางเลือกที่มีความขาดแคลนแท้จริง ไม่สามารถสังเคราะห์ทางกายภาพได้เหมือนเพชรหรือทอง",
-            "category": "Digital Asset"
-        },
-        {
-            "symbol": "ASML",
-            "name": "ASML Holding N.V.",
-            "exchange": "Euronext Amsterdam",
-            "reason": "ผู้ผลิตเครื่องจักรผลิตชิประบบ EUV เพียงรายเดียวของโลก ขาดไม่ได้ในห่วงโซ่ชิปขั้นสูง",
-            "category": "Tech Hardware"
+            "symbol": "PANW",
+            "name": "Palo Alto Networks, Inc.",
+            "exchange": "NASDAQ",
+            "reason": "ได้รับประโยชน์โดยตรงจากความเสี่ยงภัยคุกคามทางไซเบอร์และสงครามไฮบริดที่เพิ่มขึ้นทั่วโลก",
+            "category": "Cybersecurity"
         },
         {
             "symbol": "AMZN",
             "name": "Amazon.com, Inc.",
             "exchange": "NASDAQ",
-            "reason": "การเติบโตของ AWS และการนำระบบอัตโนมัติ AI มาเพิ่มอัตรากำไรของธุรกิจโลจิสติกส์",
-            "category": "E-Commerce / Cloud"
+            "reason": "การเติบโตอย่างมั่นคงของ AWS เพื่อรองรับ Data Center และการฟื้นตัวของอัตรากำไรในธุรกิจอีคอมเมิร์ซ",
+            "category": "Tech"
         },
         {
-            "symbol": "GOOGL",
-            "name": "Alphabet Inc.",
-            "exchange": "NASDAQ",
-            "reason": "มีคลังข้อมูลและโมเดล AI ครบวงจร พร้อมธุรกิจโฆษณาและคลาวด์ที่มีกระแสเงินสดแข็งแกร่ง",
-            "category": "Tech / AI"
-        },
-        {
-            "symbol": "ETH",
-            "name": "Ethereum",
-            "exchange": "Global Crypto Market",
-            "reason": "กระดูกสันหลังของระบบการเงินแบบไร้ศูนย์กลาง (DeFi) และการทำ Tokenization สินทรัพย์โลกจริง",
-            "category": "Smart Contract Platform"
-        },
-        {
-            "symbol": "NVO",
-            "name": "Novo Nordisk A/S",
-            "exchange": "NYSE",
-            "reason": "ผู้นำตลาดยารักษาโรคเบาหวานและลดน้ำหนักกลุ่ม GLP-1 ที่มีความต้องการทั่วโลกสูงต่อเนื่อง",
-            "category": "Healthcare"
+            "symbol": "ASML",
+            "name": "ASML Holding N.V.",
+            "exchange": "Euronext Amsterdam",
+            "reason": "ผู้ผูกขาดเทคโนโลยีเครื่องผลิตชิป EUV ซึ่งจำเป็นอย่างยิ่งต่อการแข่งขันผลิตเซมิคอนดักเตอร์โลก",
+            "category": "Tech"
         },
         {
             "symbol": "0700.HK",
             "name": "Tencent Holdings Limited",
             "exchange": "HKEX",
-            "reason": "ยักษ์ใหญ่เทคโนโลยีจีน มูลค่าหุ้นน่าดึงดูด และเป็นผู้นำด้านระบบนิเวศดิจิทัลและ AI ในเอเชีย",
-            "category": "Tech / Asia"
+            "reason": "มูลค่าหุ้นน่าสนใจ มีกระแสเงินสดมั่นคงและเป็นผู้นำด้านเทคโนโลยี/AI ของจีนที่ฟื้นตัวตามเศรษฐกิจเอเชีย",
+            "category": "Tech"
         },
         {
-            "symbol": "SAP",
-            "name": "SAP SE",
-            "exchange": "XETRA",
-            "reason": "ผู้นำระบบ Cloud ERP ในยุโรปที่ลูกค้าธุรกิจต้องพึ่งพาและมีการเปลี่ยนผ่านสู่คลาวด์อย่างรวดเร็ว",
-            "category": "Enterprise Software"
+            "symbol": "CRWD",
+            "name": "CrowdStrike Holdings, Inc.",
+            "exchange": "NASDAQ",
+            "reason": "ผู้นำระบบความปลอดภัย Cloud & Endpoint Security ตอบโจทย์วิกฤติความมั่นคงทางไซเบอร์ยุค AI",
+            "category": "Cybersecurity"
         },
         {
-            "symbol": "005930.KS",
-            "name": "Samsung Electronics Co., Ltd.",
-            "exchange": "KRX",
-            "reason": "ได้รับอานิสงส์จากการฟื้นตัวของวงจรชิปหน่วยความจำ HBM เพื่อรองรับเซิร์ฟเวอร์ AI",
-            "category": "Tech Hardware / Asia"
+            "symbol": "GOOGL",
+            "name": "Alphabet Inc.",
+            "exchange": "NASDAQ",
+            "reason": "มีระบบนิเวศข้อมูลขนาดใหญ่ โครงสร้างพื้นฐาน AI ครบวงจร และฐานะการเงินแข็งแกร่งระดับแนวหน้า",
+            "category": "Tech"
         },
         {
-            "symbol": "DELTA",
+            "symbol": "SU.PA",
+            "name": "Schneider Electric SE",
+            "exchange": "Euronext Paris",
+            "reason": "ได้อานิสงส์สำคัญจากการจัดการพลังงานและโครงสร้างพื้นฐานระบบไฟฟ้าสำหรับ Data Center ทั่วโลก",
+            "category": "Industrial"
+        },
+        {
+            "symbol": "AVGO",
+            "name": "Broadcom Inc.",
+            "exchange": "NASDAQ",
+            "reason": "ผู้นำด้านชิปเชื่อมต่อเครือข่ายสำหรับ Data Center และการออกแบบ Custom AI ASIC ให้กับบริษัทยักษ์ใหญ่",
+            "category": "Tech"
+        },
+        {
+            "symbol": "DELTA.BK",
             "name": "Delta Electronics (Thailand) PCL",
             "exchange": "SET",
-            "reason": "ผู้ผลิตชิ้นส่วนเพาเวอร์ซัพพลายและระบบระบายความร้อน Data Center รับประโยชน์จากการไหลเข้าของ FDI",
-            "category": "Electronics / Thailand"
+            "reason": "ผู้ผลิตโซลูชันระบบพลังงานสำหรับ AI Data Center ระดับโลก รับประโยชน์จากการย้ายฐาน FDI สู่ไทย",
+            "category": "Tech"
         },
         {
-            "symbol": "GULF",
-            "name": "Gulf Energy Development PCL",
-            "exchange": "SET",
-            "reason": "ผู้นำพลังงานสะอาดและโครงสร้างพื้นฐานดิจิทัล รวมถึงความร่วมมือในการสร้าง Data Center ในไทย",
-            "category": "Utilities & Tech"
+            "symbol": "BTC",
+            "name": "Bitcoin",
+            "exchange": "Crypto",
+            "reason": "สินทรัพย์ดิจิทัลที่มีอุปทานจำกัดชัดเจน เป็นตัวเลือกกระจายความเสี่ยงท่ามกลางความกังวลเรื่องหนี้และเงินเฟ้อ",
+            "category": "Crypto"
         },
         {
-            "symbol": "BRK.B",
-            "name": "Berkshire Hathaway Inc.",
-            "exchange": "NYSE",
-            "reason": "ถือครองเงินสดมหาศาลและกระจายความเสี่ยงในธุรกิจปัจจัยพื้นฐาน เป็นเกราะป้องกันความผันผวนของระบบการเงิน",
-            "category": "Financials / Conglomerate"
+            "symbol": "ETH",
+            "name": "Ethereum",
+            "exchange": "Crypto",
+            "reason": "โครงสร้างพื้นฐานหลักสำหรับระบบการเงินแบบไร้ศูนย์กลางและการแปลงสินทรัพย์จริงให้อยู่ในรูปดิจิทัล (RWA)",
+            "category": "Crypto"
+        },
+        {
+            "symbol": "NOVO-B.CO",
+            "name": "Novo Nordisk A/S",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "หุ้นยุโรปเชิงรับที่มีการเติบโตสูงจากตลาดยารักษาโรคอ้วนและเบาหวาน ช่วยกระจายความเสี่ยงจากหมวดเทคโนโลยี",
+            "category": "Healthcare"
         }
     ],
     "news": [
+        {
+            "title": "กรุงเทพธุรกิจ. . เปิด 8 ความเสี่ยงเศรษฐกิจโลกปี 2027 จับตาฟองสบู่ AI แตก วิกฤติไซเบอร์ จีน-ไต้หวันปะทะ สงครามน้ำมัน และหนี้สหรัฐ ปัจจัยไหนอาจกลายเป็นชนวนวิกฤติเศรษฐกิจโลกครั้งใหม่?\n.\n#เศรษฐกิจโลก #เศรษฐกิจ2027 #AI #CyberSecurity #กรุงเทพธุรกิจBRIEF - Facebook",
+            "url": "https://news.google.com/rss/articles/CBMixAZBVV95cUxONzJrQ0ZOc1Q1MHpaUmV1RmhXeW9fV3BkdHFCQkxiM0lVOWZvR29PR0dZbUx0bTdOSThPU0QwbEtSbnM5NFQzRGdXTm1vTHpPNEhFU3VMUUQ5dUFfWHFrcEV6VlFVaC1iMi1GVkJnS3AybHZtRHBiY2NHM1dPeVg1UW5BeXIzSmcwT3ctbWZhSjVkQnJUV2Z6OTdveGJjTUswZlAtbHFWQmRVNzJITHFqOTBGY3ExX2trdG5EOWQwRmVhUERObmpiakIxWmR4bHMxcDAzSDBCbDRVLTd6MGloMG9qR3c2dEdWUU84N0V3TXFWcUxqTDdsaVI1MkJhTHNGSnV5d1Ata3BPVTk5Mm5WckVBaFpWOGpRNWpUcFpqQVR3c3lBemQwX25GTm5VZTRhdXNUSlMzNDhDM0RielF3TGZLRVcySmYxLWdRVF96eEgyZ3NiUmNFMkVlS3VsbEw2ZkxzM2xqYlNlelpwLW83eFJGQ3BTa0V5N0F1dnZkNkZhVWkyaW1EREZCa25oa0VfTXRnN1ZrUVJvTUtyZkFrbDNjZzdWN1cyTnZUUnhUby1RWUVJWFN5bE1xOFREb0ZDV3VfbWFRSG1JbWpEZFd5U2EtdUpheFZSZXJjQTRwZ1BXYWpEMlV4d0lPSHh4dllwaWxUbWtNbUMta1lzOXd6X21ONWFiZHN4Vk8xakswN2RwNTJGeXVKQ09lcTZSeFVhU0RnNWlMWDVEaF9MbHoxZjAzOE9TWVhuRXBEandSY1FXUnZaVTE1NXpXQW9yRV9aMXV1ZDZkSmNrWjZnVmJOSUNSSF9RaXZoVWFpWFpreEU4OFk0T2dSMVltX1h1aVRqRFNGQmUteXQwaTZtcnM4MG1FdUxnTEdtUUVJRlZVeHNKc3kyLXQ2UDNBTmU4eVdFVlpKbjJNUXFLV0ViRzhYcW40cFZYR0tPZzhOS1FhNkE5WmdnRTloUUtwUUV3clo3aDEyajhfSlZPOXVfMlhRX2tEczdqOVc3a1QwLXR5TlIxT3NxUG4xSG1XYng5dVJZS2lOZklnZkJSM1U2UVhvNkc5c1hqeG9DTkttVmtRQWZvS084TXhtNGtiS1I2WEpfNXBodg?oc=5",
+            "source": "Facebook",
+            "date": "2026-12-31T09:30:34+00:00"
+        },
+        {
+            "title": "สรุป \"เศรษฐกิจโลก\" ปี 2026 อะไรได้ไปต่อปี 2027? - TNN Thailand",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1lX3JSTmNXV05VSjNJSDhfZUxZSldsZ0lhWnRSNTJaV0Jmc2NsdjBoR0sxWi1GcE5FazFaZEVaLXpxYWNJT2xIdmFyVGsxU3A0dU5IRzVtMkprNm1kY2NCdlhVSQ?oc=5",
+            "source": "TNN Thailand",
+            "date": "2026-12-31T01:00:00+00:00"
+        },
+        {
+            "title": "เปิดเป้าดัชนี 10 โบรกเกอร์ ส่อง Outlook หุ้นไทยปี 2570 จับตาทิศทาง SET รับปัจจัยหนุน–ความท้าทาย - TNN Thailand",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tWDg2UXI4ejNqaTBCbGZkMlE3dmx3b0dob1VJb1dVR1ZrcEZub0FWelNpRDZsdE5TRXRXVnlMUHd4ZUpBcmVNTjVjOGFleUNkY1J5Q01WV0NQVXpkRFktRUNaVQ?oc=5",
+            "source": "TNN Thailand",
+            "date": "2026-12-30T17:29:28+00:00"
+        },
+        {
+            "title": "หุ้นไทย ปิดบวก 1.30 จุด แรงซื้อแบงก์ใหญ่หนุนท้ายปี 69 ลุ้นปี 70 แกว่งไซด์เวย์อัพ | การเงินธนาคาร - LINE TODAY",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZVlWcldQbGdoNFpaWDl2RHhsdjZUT0xiMXIyZ2txQ0QzMHVWSDh5NXhCMmNiT2d5NEZQc2Z3TkJUVWdnaTRlT1FaUHN3d092bExJOE5B?oc=5",
+            "source": "LINE TODAY",
+            "date": "2026-12-30T15:03:24+00:00"
+        },
+        {
+            "title": "ฟองสบู่ AI แตกหรือแค่พักฐาน? ส่องหุ้นไทย-คริปโท-ทองคำปี 70 - มติชนออนไลน์",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeUtIcW1waWMwcWRBY202YlJDVzM0S2xuM3dTRUIyS0RNb3JFZmhaSXNYcHB0RFptQ3VrbnpOQ2JhNlpnTEdBTXhOUkpYeW9kT0M4S0RLMmdpZGc?oc=5",
+            "source": "มติชนออนไลน์",
+            "date": "2026-12-30T10:10:00+00:00"
+        },
         {
             "title": "สะเทือนระบบการเงินโลก! จีนผลิตเพชรแท้ สหรัฐฯ อ้างสร้างทองคำแท้ ท้าทายหลักประกันความมั่งคั่งนับร้อยปี!\n\nตลอดหลายร้อยปีที่ผ่านมา ทองคำไม่ได้เป็นเพียงเครื่องประดับหรือสัญลักษณ์ของความมั่งคั่ง แต่ยังเคยเป็นหลักประกันมูลค่าของเงินตรา และเป็นรากฐานสำคัญของระบบการเงินระหว่างประเทศ\n\nแต่วันนี้ เมื่อจีนสามารถผลิตเพชรแท้ในระดับอุตสาหกรรม ขณะที่บริษัทเทคโนโลยีของสหรัฐอเมริกาอ้างว่าสามารถเปลี่ยนปรอทให้กลายเป็นทองคำแท้ได้สำเร็จ สิ่งที่กำลังถูกท้าทายจึงไม่ใช่เพียงราคาของเพชรและทองคำ แต่รวมถึงความเชื่อมั่นในสินทรัพย์ที่มนุษย์ใช้รักษาความมั่งคั่งมาหลายชั่วอายุคน\n\n**บทเรียนจากเพชร ราคาถูกลงถึง 95%**\n\nสำนักข่าวรอยเตอร์สรายงานเมื่อวันที่ 26 ธันวาคม 2569 ว่า จีนมีกำลังการผลิตเพชรดิบสังเคราะห์ประมาณ 63% ของกำลังผลิตทั่วโลก ขณะที่เพชรสังเคราะห์มีราคาต่ำกว่าเพชรธรรมชาติถึง 90–95%\n\nหมายความว่า หากเพชรธรรมชาติราคา 100,000 บาท เพชรสังเคราะห์ที่มีคุณสมบัติใกล้เคียงกันอาจมีราคาเพียง 5,000–10,000 บาท\n\nที่สำคัญ สิ่งที่จีนผลิตขึ้นไม่ใช่เพชรปลอม แต่เป็นเพชรแท้ที่เกิดจากกระบวนการทางวิทยาศาสตร์\n\nผลกระทบกำลังเกิดขึ้นกับธ - Facebook",
             "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxPQ2tESGVyNUJIOGFNRzRNdEhWN1JnVkFXUmpka0tzSTdqTTJTMmRVbHdtbmhXcDFKTmZoQXZGbEY3Z2hDRDZZUkY2dFBZbEtuVHNhb0JFcUhYTXVKcnQ3Y0NzRFRlTmJZZzV2Z2xZa2czQ19QZU9BOEpOYnpfbE16MDd3VzVOVFQ2NHFOZXltUjZMWlM2OUNwVEk2aTFGUHJ0WnBSTklNVUxLRkYxcFliY3A2UEJEeUJobGZPQUZvX0dDWjVUX1B2NjMyb3NONTE4T0ZLbkMySTc2aDI4MWItYk9VT0dWR254UV9QRGoxTTdsdW16X1R4ZlhWMzFvbmdmSVFkTzlEVWJEZVE4UG1uYVp3SUZBRnVpb0Y5bzhXQXlMLTU0ZWVzaXhxaGRycHFpQ1ZUMERINzhBSFE3RlR2dWF4eGZPWE5UWXZlSkJlM0pOX3J0MnhaNG9YR2NYZ2dCZm9wNURkX2NIYzdJVjBHUlNuTURleHJlQWx6bDBGWXVrTG9CeF94NU1LVVVMVE9oWjBjZW1iOC11Y0MxM0ttbE5ELUtTSXVDVnNyaHpISlhGbUc0aldEMy1fWHhhTGlWdXNfQnNJU19WUHpjS3MxSzdmQVhvUDhPdFNMLUdoVl9lbW0wZEVna1pOaDgzb2o1MWdrU3pRMHd2NE9EVmxWZUVVZG5qN1ZqeVhWX1B1RDZWM2t2cXJXUGtrMXZwTk9FaDNOemJjVXlFS0Vxd3NXSVZHRFJNc0d1TG56OUdTbThRUXBzbkJXUWR5NTNWdklNNlBhM1FiTWdlMkVsQjZJVm5Gc1M3ZG1jOXY2RDNtT1V1WnE1WHhjc2FEVW1objJwbkt5c3lVVU5idTI4RjR4anpPc0NuZmI2ZXhwRkdjSkx0LUhRVFhhbkVLQWdTbTZwdzFjYUJVY1ZpbzNOemxxTkJVM0VHTTFQTnBBTkFWNjZVMWtySzdfQ3BCNzc0T1RidGdsN2VRTlVvdDFEYV9mcHRPTGhWZkJHYkQ4N1AydXJNZTBmRHM5RjRqdEp3eXFJdU53bHRZLVF4RjVBUmVmVG5wNlFfX1VKc1RqSzJNMGxUNFNDazNsVnlpUlJnVDJJTG5jcC1rVHFjMVVfTUQ5eVQ2czREWHZheEtyUUZqWHBtZ0kyRjl4a19nR254R0YyVklsbHNENjRZdE1Jbkc4LThTdHd4d1l4UVJjdTNMclZocjhnTG5wTno4bDBpVlpsTUVjaTg3VldTTVhyZVJWQTU3VjZxMmNlRnFNQ3hjbXI3M0JVamI1bVRIdTZwa1JLNGhleG56Z0R0ektZTUhkZEFKMzJ4OEhzVzl1c2gzOTRZbEpBRUxoT1NtVW5CRWM?oc=5",
@@ -290,36 +320,6 @@
             "url": "https://th.headtopics.com/news/738079323652360134780-91027913",
             "source": "th.headtopics.com",
             "date": "2026-12-24T22:51:00+00:00"
-        },
-        {
-            "title": "'9 ธีมลงทุน' ปี 2027 สู้ยุคโลกเดือด | SET Afternoon | 24-12-69 - bangkokbiznews",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1hTVN4Rm85WU1pVjVQb00xMkZQUzRzWTdQbVIzR2JZWmE1RGNDdDJNMG5oaGF0aTV2R1NEOXFQNXBWVng3akt1ZEtyWGpuOHdQMVRRdTVuX1lVaEJxOUhqYjB3?oc=5",
-            "source": "bangkokbiznews",
-            "date": "2026-12-24T08:00:00+00:00"
-        },
-        {
-            "title": "HSH : โลกเปลี่ยนทิศ! เมื่อยุคโลกาภิวัตน์สิ้นสุดลง จุดเปลี่ยนเศรษฐกิจ ทองคำก้าวสู่บทบาทใหม่ - มิติหุ้น | ชี้ชัดทุกการลงทุน - มิติหุ้น",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUEZHRFlEQXhfb1JqUXA3cjZHaml0Um8zRlJHcU1uQXNhQjZEb2FkRkRvcHZZTnRFY18tVjBBV1UwQV8yQzVtLWp0MFUyOGJFb0NMbDNB?oc=5",
-            "source": "มิติหุ้น",
-            "date": "2026-12-24T06:55:57+00:00"
-        },
-        {
-            "title": "หุ้นไทยภาคเช้า ปิดบวก 5.82 จุด รับแรงซื้อแบงก์-หุ้นปันผล ลุ้นครม.เคาะ TISA ทันปีนี้ แต่ upside ยังจำกัด - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHRUJhcTNRODRJWFNsVFZxZjFpcjhxZXUyREtQTmJHRENQMmdjQUJLdkRQM29HZklEdG4wNWk3X2dCNDJwdFRUNDJDWDNRWVVJMk01djZ3?oc=5",
-            "source": "LINE TODAY",
-            "date": "2026-12-24T06:47:33+00:00"
-        },
-        {
-            "title": "ฮั่วเซ่งเฮง ชี้เศรษฐกิจโลกถึงจุดเปลี่ยนหลัง `เจดี แวนซ์` ประกาศสิ้นสุดยุคโลกาภิวัตน์ จับตาเงินเฟ้อ-หุ้นเทคฯ - efin.finance",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNZS1kYVh4T0hIRnRGSE9OX1loT01ZSUc5LUowdUZSU3V1UXRodGtzMTItLUctTEJmVUViblhtRTNoMUhWYUZYX0kySGNRX3dQdEtHeEZ4ZVBCQk5UVkVHLTlR?oc=5",
-            "source": "efin.finance",
-            "date": "2026-12-24T04:27:46+00:00"
-        },
-        {
-            "title": "ระเบิดเวลาหุ้นไทย - ข่าวหุ้นธุรกิจออนไลน์",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50eU5Db2xfajFVUzllcGxtbDVfd0tKTS0wVmI1dHgtU1VsekFDV3ZiS0lKOFljRlgzNjlTN0UyVk9tZlhuSldfMnhQWlAtUQ?oc=5",
-            "source": "ข่าวหุ้นธุรกิจออนไลน์",
-            "date": "2026-12-24T00:00:41+00:00"
         }
     ]
 }
